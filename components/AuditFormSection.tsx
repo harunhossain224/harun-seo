@@ -139,11 +139,11 @@ export default function AuditFormSection() {
               </div>
 
               <h2 className="text-3xl sm:text-4xl font-extrabold dark:text-white text-[#092328] tracking-tight mb-4">
-                Request Your <span className="dark:text-[#8BBB92] text-[#2A835F]">Free SEO Audit</span>
+                Request Your <span className="dark:text-[#8BBB92] text-[#2A835F]">Free SEO Audit in Bangladesh</span>
               </h2>
 
               <p className="text-sm sm:text-base dark:text-gray-300 text-gray-700 leading-relaxed mb-8">
-                Get a complimentary, manual SEO audit of your website. I will personally analyze your website&apos;s technical health, indexing errors, backlink authority, and key ranking bottlenecks.
+                Get a complimentary, manual SEO audit from Md. Harun or Roshid (Senior SEO Specialist). I will personally analyze your website&apos;s technical health, indexing errors, competitor gaps, and key ranking bottlenecks.
               </p>
 
               {/* Direct Info Pills */}

@@ -60,10 +60,10 @@ export default function FAQSection() {
             <span className="text-xs font-semibold dark:text-[#8BBB92] text-[#12544F] uppercase tracking-wider">Frequently Asked Questions</span>
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold dark:text-white text-[#092328] tracking-tight">
-            Common <span className="dark:text-[#8BBB92] text-[#2A835F]">Questions Answered</span>
+            Frequently Asked <span className="dark:text-[#8BBB92] text-[#2A835F]">SEO Questions</span>
           </h2>
           <p className="mt-4 dark:text-gray-300 text-gray-700 text-base sm:text-lg">
-            Everything you need to know about my SEO methodology, link building ethics, and timelines.
+            Everything you need to know about Harun SEO&apos;s methodology, link building ethics, and ranking timelines in Bangladesh and globally.
           </p>
         </div>
 

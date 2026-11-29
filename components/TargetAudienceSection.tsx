@@ -31,10 +31,10 @@ export default function TargetAudienceSection() {
             <span className="text-xs font-semibold dark:text-[#8BBB92] text-[#12544F] uppercase tracking-wider">Industry Focus & Geography</span>
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold dark:text-white text-[#092328] tracking-tight">
-            Target Industries & <span className="dark:text-[#8BBB92] text-[#2A835F]">Global Markets</span>
+            Target Industries & <span className="dark:text-[#8BBB92] text-[#2A835F]">Global Markets Served</span>
           </h2>
           <p className="mt-4 dark:text-gray-300 text-gray-700 text-base sm:text-lg">
-            Delivering tailored SEO strategies for diverse business niches worldwide.
+            Delivering tailored SEO campaigns, e-commerce growth strategies, and technical search audits for high-growth businesses across Bangladesh and global markets.
           </p>
         </div>
 

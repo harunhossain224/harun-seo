@@ -128,10 +128,10 @@ export default function CaseStudiesSection() {
             </span>
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold dark:text-white text-[#092328] tracking-tight">
-            SEO Growth <span className="dark:text-[#8BBB92] text-[#2A835F]">Case Studies</span>
+            Proven SEO <span className="dark:text-[#8BBB92] text-[#2A835F]">Case Studies</span> &amp; Ranking Results
           </h2>
           <p className="mt-4 dark:text-gray-300 text-gray-700 text-base sm:text-lg leading-relaxed">
-            Real data, verifiable results, and transparent strategies across AI-first search, e-commerce, local maps, and video discovery.
+            Real data, verifiable organic growth, and transparent results executed by Md. Harun or Roshid (Harun SEO) across e-commerce, local businesses, and modern AI search platforms.
           </p>
         </div>
 

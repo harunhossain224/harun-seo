@@ -26,10 +26,10 @@ export default function ExperienceSection() {
             <span className="text-xs font-semibold dark:text-[#8BBB92] text-[#12544F] uppercase tracking-wider">Career Timeline & Roles</span>
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold dark:text-white text-[#092328] tracking-tight">
-            Professional <span className="dark:text-[#8BBB92] text-[#2A835F]">Experience</span>
+            Professional <span className="dark:text-[#8BBB92] text-[#2A835F]">SEO Experience</span> &amp; Background
           </h2>
           <p className="mt-4 dark:text-gray-300 text-gray-700 text-base sm:text-lg">
-            Proven track record of technical precision and ethical backlink growth.
+            5+ years of verified hands-on expertise in Technical SEO, white-hat link acquisition, and client ranking growth as Senior SEO Executive at ScaleUP Ads Agency.
           </p>
         </div>
 

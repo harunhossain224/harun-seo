@@ -184,10 +184,10 @@ export default function ServicesSection() {
             </span>
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold dark:text-white text-[#092328] tracking-tight">
-            Future-Ready <span className="dark:text-[#8BBB92] text-[#2A835F]">SEO Services</span>
+            Comprehensive <span className="dark:text-[#8BBB92] text-[#2A835F]">SEO Services</span> for Sustainable Ranking
           </h2>
           <p className="mt-4 dark:text-gray-300 text-gray-700 text-base sm:text-lg">
-            Built for modern search engines (Google, Google Maps) and AI discovery platforms (ChatGPT, Gemini, Perplexity).
+            From in-depth Technical SEO Audits to White-Hat Link Building and AI-First GEO optimization, Harun SEO delivers measurable organic search growth across Bangladesh and global markets.
           </p>
 
           {/* Filter Tabs matching Sourov's categories */}

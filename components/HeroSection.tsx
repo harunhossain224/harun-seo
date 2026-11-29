@@ -60,12 +60,15 @@ export default function HeroSection() {
               </span>
               <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black dark:text-white text-[#092328] tracking-tight leading-[1.08] mt-1">
                 Md. Harun or Roshid
+                <span className="block text-2xl sm:text-3xl lg:text-4xl font-extrabold dark:text-[#8BBB92] text-[#2A835F] mt-2">
+                  Top-Ranked SEO Expert in Bangladesh (Harun SEO)
+                </span>
               </h1>
             </div>
 
-            {/* Top-Ranked SEO Expert In Bangladesh Sub-headline */}
-            <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold dark:text-gray-100 text-[#092328] tracking-tight mb-5 flex items-center gap-2 flex-wrap">
-              <span>Top-Ranked SEO Expert in Bangladesh</span>
+            {/* Sub-headline with targeted commercial SEO keywords */}
+            <h2 className="text-lg sm:text-xl lg:text-2xl font-bold dark:text-gray-200 text-[#092328] tracking-tight mb-5 flex items-center gap-2 flex-wrap">
+              <span>Senior Technical SEO Specialist &amp; AI-First GEO Consultant</span>
               <span className="text-xs px-2.5 py-1 rounded-full bg-[#2A835F] text-white font-bold uppercase tracking-wider">
                 Google #1
               </span>
