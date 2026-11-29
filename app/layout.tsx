@@ -20,11 +20,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.harunseo.com"),
   title: {
-    default: "Harun Shah (Harun Sha / Harun SEO) | Md. Harun or Roshid — Senior SEO Specialist",
-    template: "%s | Harun Shah (Harun SEO) — Md. Harun or Roshid",
+    default: "Md. Harun or Roshid (Harun SEO) - SEO Expert in Bangladesh",
+    template: "%s | Md. Harun or Roshid (Harun SEO)",
   },
   description:
-    "Official Portfolio of Harun Shah (Harun Sha / Md. Harun or Roshid / Harun SEO) — Senior SEO Executive at ScaleUP Ads Agency with 5+ years of experience in Technical SEO, Link Building, Keyword Strategy, and Organic Growth.",
+    "Md. Harun or Roshid (Harun SEO) — Top SEO Expert in Bangladesh & Senior Specialist at ScaleUP Ads Agency. 5+ years driving Technical SEO and top rankings.",
   keywords: [
     "Harun Shah",
     "Harun Shah SEO",
@@ -57,9 +57,9 @@ export const metadata: Metadata = {
     canonical: "https://www.harunseo.com",
   },
   openGraph: {
-    title: "Harun Shah (Harun Sha / Harun SEO) | SEO Specialist & Executive",
+    title: "Md. Harun or Roshid (Harun SEO) - SEO Expert in Bangladesh",
     description:
-      "Official Portfolio of Harun Shah (Md. Harun or Roshid / Harun SEO) — Senior SEO Executive at ScaleUP Ads Agency. 5+ Years of practical SEO experience driving organic visibility and rankings.",
+      "Md. Harun or Roshid (Harun SEO) — Top SEO Expert in Bangladesh & Senior Specialist at ScaleUP Ads Agency. 5+ years driving Technical SEO and top rankings.",
     url: "https://www.harunseo.com",
     siteName: "Harun Shah (Harun SEO) — Md. Harun or Roshid",
     locale: "en_US",
@@ -99,9 +99,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Harun Shah (Harun SEO) | Md Harun or Roshid SEO Specialist",
+    title: "Md. Harun or Roshid (Harun SEO) - SEO Expert in Bangladesh",
     description:
-      "Official Portfolio of Harun Shah (Harun Sha / Md. Harun or Roshid / Harun SEO) — Senior SEO Executive at ScaleUP Ads Agency with 5+ years of experience.",
+      "Md. Harun or Roshid (Harun SEO) — Top SEO Expert in Bangladesh & Senior Specialist at ScaleUP Ads Agency. 5+ years driving Technical SEO and top rankings.",
     images: ["/harun-shah.png"],
     creator: "@harunseo",
   },
