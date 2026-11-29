@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
@@ -9,6 +9,13 @@ const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
 });
+
+export const viewport: Viewport = {
+  themeColor: "#092328",
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 5,
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.harunseo.com"),
@@ -170,7 +177,9 @@ const jsonLd = {
       telephone: "+8801972835738",
       sameAs: [
         "https://www.harunseo.com",
+        "https://github.com/harunhossain224",
         "https://wa.me/8801972835738",
+        "mailto:harunsha197@gmail.com",
       ],
       knowsAbout: [
         "Search Engine Optimization (SEO)",
@@ -273,6 +282,132 @@ const jsonLd = {
       primaryImageOfPage: {
         "@id": "https://www.harunseo.com/#personimage",
       },
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.harunseo.com/#service",
+      name: "Harun SEO — Professional SEO Services",
+      url: "https://www.harunseo.com",
+      telephone: "+8801972835738",
+      email: "harunsha197@gmail.com",
+      priceRange: "$$",
+      image: "https://www.harunseo.com/harun-shah.png",
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Dhaka",
+        addressCountry: "BD",
+      },
+      founder: {
+        "@id": "https://www.harunseo.com/#person",
+      },
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "SEO Services",
+        itemListElement: [
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "Technical SEO Audit & Crawl Error Fixes",
+              description: "Comprehensive technical SEO analysis, crawl budget optimization, canonical and indexing resolution.",
+            },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "High-Authority Link Building & Outreach",
+              description: "Manual white-hat backlink acquisition, niche guest posting, profile links, and high-impact Tiered link building.",
+            },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "AI-First SEO & Generative Engine Optimization (GEO)",
+              description: "Optimizing website entities for ChatGPT Search, Google Gemini AI Overviews (AIO), and Perplexity citations.",
+            },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "Local SEO & Google Maps Optimization",
+              description: "Google Business Profile (GBP) ranking, local citation building, and geo-targeted landing page SEO.",
+            },
+          },
+        ],
+      },
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.harunseo.com/#faq",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What SEO services do you provide?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "I specialize in end-to-end SEO solutions including Technical SEO analysis, On-Page metadata & heading optimization, High-Quality manual backlink building, Keyword Research & Search Intent mapping, Competitor analysis, Local SEO & Google Business Profile optimization, and comprehensive SEO audits.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How long does SEO take to show ranking results?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Technical crawl and indexing fixes usually reflect in Google Search Console within 2 to 4 weeks. Organic traffic growth and top keyword rank improvements typically manifest within 3 to 6 months depending on your industry competition and existing website authority.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Do you use PBNs or automated backlink software?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "No, absolutely not. I follow a strict ethical white-hat policy: ZERO PBNs (Private Blog Networks), zero automated link spam, and zero link farms. Every backlink is manually acquired through Web 2.0, high-DA profile building, niche citations, and contextual outreach.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Do you offer monthly SEO retainers & management?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes! Monthly SEO management includes continuous Google Search Console monitoring, ongoing backlink acquisition, rank position tracking, indexing error resolution, and detailed monthly analytics reports.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is included in your free SEO audit?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The free manual SEO audit examines your website's technical health, Google Search Console indexing status, canonical tags, sitemap/robots.txt configurations, metadata optimization, page speed bottlenecks, and backlink authority compared to top competitors.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can you optimize local businesses for Google Map Pack?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. I optimize Google Business Profiles (GBP), establish NAP (Name, Address, Phone) consistency across verified web directories, build local citations, and target geo-specific search keywords.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can you work with international clients outside Bangladesh?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes! I routinely work with international clients and agencies across the United States (USA), United Kingdom (UK), Australia, Canada, Europe, UAE, and other global markets.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How do we get started on an SEO project?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Simply fill out the Free SEO Audit Request form or send me a message on WhatsApp (+880 1972-835738). I will review your website and provide a customized SEO action plan and pricing proposal.",
+          },
+        },
+      ],
     },
   ],
 };
