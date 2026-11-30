@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Md. Harun or Roshid (Harun SEO) — Official Portfolio & SEO Knowledge Base
 
-## Getting Started
+[![Website](https://img.shields.io/badge/Website-harunseo.com-092328?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.harunseo.com)
+[![Role](https://img.shields.io/badge/Role-Senior%20SEO%20Specialist-2A835F?style=for-the-badge)](https://www.harunseo.com/about)
+[![Agency](https://img.shields.io/badge/Agency-ScaleUP%20Ads%20Agency-12544F?style=for-the-badge)](https://www.harunseo.com)
 
-First, run the development server:
+Welcome to the official repository and open-source documentation hub for **[Md. Harun or Roshid (Harun SEO)](https://www.harunseo.com)** — Senior SEO Specialist and Executive at **ScaleUP Ads Agency**, specializing in **Technical SEO**, **AI-First Search & GEO Optimization (ChatGPT, Perplexity, Google Gemini)**, **White-Hat Backlink Acquisition**, and **Local SEO Domination**.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🌐 Live Website & Core Pages
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Explore the live platform, services, credentials, and full case studies:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- 🏠 **Main Website & Services:** [Md. Harun or Roshid — Top-Ranked SEO Expert in Bangladesh](https://www.harunseo.com)
+- 👤 **Professional Biography & Credentials:** [About Md. Harun or Roshid | Senior SEO Executive](https://www.harunseo.com/about)
+- 📚 **SEO Publication & Resource Center:** [Harun SEO Blog & Industry Insights](https://www.harunseo.com/blog)
+- 🎯 **Request a Free Site Review:** [Complimentary Manual Technical SEO Audit](https://www.harunseo.com/#audit-form)
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 📖 In-Depth SEO Guides & Published Case Studies
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Read comprehensive, actionable organic growth blueprints published on [Harun SEO Blog](https://www.harunseo.com/blog):
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. **[Complete Technical SEO Audit Checklist: Fix Crawl Errors & Indexing Traps](https://www.harunseo.com/blog/technical-seo-audit-checklist-fix-crawl-errors)**  
+   *A masterclass on discovering and resolving crawl budget waste, redirect chains, canonical anomalies, and Google Search Console indexing bottlenecks.*
 
-## Deploy on Vercel
+2. **[Ethical White-Hat Link Building: How to Acquire High-DA Authority Backlinks](https://www.harunseo.com/blog/white-hat-link-building-strategies-high-da-backlinks)**  
+   *Actionable strategies for natural authority acquisition through digital PR, broken link reclamation, high-tier editorial outreach, and zero-PBN compliance.*
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+3. **[Keyword Search Intent Mastery: Converting Traffic into High-Paying Leads](https://www.harunseo.com/blog/keyword-intent-optimization-organic-leads)**  
+   *Mapping commercial, transactional, and informational search intent to dominate high-value buyer queries and generate compounding pipeline revenue.*
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+4. **[Local SEO Mastery: Dominate Google 3-Pack & Local Maps in 2026](https://www.harunseo.com/blog/local-seo-mastery-dominate-google-maps-local-pack)**  
+   *The definitive tactical framework for Google Business Profile (GBP) optimization, geo-targeted NAP citation consistency, and hyper-local rank dominance.*
+
+---
+
+## 🛠️ Core SEO Competencies
+
+- **Technical Architecture:** Next.js Server-Side Rendering (SSR), Core Web Vitals (LCP, INP, CLS), Schema.org Microdata (`ProfessionalService`, `FAQPage`, `BlogPosting`), Canonicalization, XML Sitemaps, and robots.txt.
+- **Search Generative Experience (GEO / AIO):** Optimizing knowledge graph entity nodes for AI discovery across ChatGPT Search, Google Gemini, and Perplexity AI.
+- **On-Page & Semantic SEO:** Heading hierarchy (H1-H3), TF-IDF topical modeling, natural keyword density, and internal link routing.
+- **Off-Page Authority:** Manual white-hat outreach, unlinked brand mentions, high-DA contextual backlinks, and citation syndication.
+
+---
+
+## 📬 Contact & Consultations
+
+- **Official Website:** [https://www.harunseo.com](https://www.harunseo.com)
+- **Direct Email:** [harunsha197@gmail.com](mailto:harunsha197@gmail.com)
+- **Direct WhatsApp:** [+880 1972-835738](https://wa.me/8801972835738)
+- **Location:** Dhaka, Bangladesh
+
+---
+*© 2026 Md. Harun or Roshid (Harun SEO). Built with Next.js, TypeScript, and Tailwind CSS. All rights reserved.*
