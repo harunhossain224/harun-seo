@@ -47,14 +47,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const url = `https://www.harunseo.com/blog/${post.slug}`;
 
   return {
-    title: `${post.title} | Md. Harun or Roshid`,
+    title: `${post.title} | Harun SEO`,
     description: post.excerpt,
     keywords: post.tags,
     alternates: {
       canonical: url,
     },
     openGraph: {
-      title: `${post.title} | Md. Harun or Roshid`,
+      title: `${post.title} | Harun SEO`,
       description: post.excerpt,
       url,
       type: "article",
@@ -64,7 +64,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     },
     twitter: {
       card: "summary_large_image",
-      title: `${post.title} | Md. Harun or Roshid`,
+      title: `${post.title} | Harun SEO`,
       description: post.excerpt,
     },
   };

@@ -26,9 +26,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Harun Shah (Harun Sha) — About Md. Harun or Roshid | Senior SEO Specialist",
+  title: "About Md. Harun or Roshid (Harun SEO) - Senior SEO Expert",
   description:
-    "Discover the career, expertise, and SEO methodology of Harun Shah (Harun Sha / Md. Harun or Roshid / Harun SEO) — Senior SEO Executive at ScaleUP Ads Agency with 5+ years of experience in Technical SEO, Link Building, and Organic Growth.",
+    "Learn about Md. Harun or Roshid (Harun SEO), Senior SEO Specialist at ScaleUP Ads Agency with 5+ years of expertise in Technical SEO and link building.",
   keywords: [
     "Harun Shah",
     "Harun Shah SEO",
@@ -52,9 +52,9 @@ export const metadata: Metadata = {
     canonical: "https://www.harunseo.com/about",
   },
   openGraph: {
-    title: "Harun Shah (Harun Sha) — About Md. Harun or Roshid | Senior SEO Specialist",
+    title: "About Md. Harun or Roshid (Harun SEO) - Senior SEO Expert",
     description:
-      "Official biography and portfolio of Harun Shah (Harun Sha / Md. Harun or Roshid / Harun SEO) — SEO Executive at ScaleUP Ads Agency with 5+ years of experience in Technical SEO and Link Building.",
+      "Learn about Md. Harun or Roshid (Harun SEO), Senior SEO Specialist at ScaleUP Ads Agency with 5+ years of expertise in Technical SEO and link building.",
     url: "https://www.harunseo.com/about",
     type: "profile",
     images: [

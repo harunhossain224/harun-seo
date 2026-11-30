@@ -9,7 +9,7 @@ import { Sparkles, BookOpen, ArrowRight, ShieldCheck, Flame, Calendar, Clock } f
 export const metadata: Metadata = {
   title: "SEO Blog & Industry Insights | Md. Harun or Roshid",
   description:
-    "Actionable, data-driven guides on Technical SEO, White-Hat Link Building, Search Intent Optimization, and Local Citations by Md. Harun or Roshid.",
+    "Actionable, data-driven guides on Technical SEO, White-Hat Link Building, Search Intent Optimization, and Local Citations by Md. Harun or Roshid (Harun SEO).",
   keywords: [
     "SEO Blog",
     "Technical SEO Guides",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "SEO Blog & Industry Insights | Md. Harun or Roshid",
     description:
-      "Actionable, data-driven guides on Technical SEO, White-Hat Link Building, Search Intent Optimization, and Local Citations.",
+      "Actionable, data-driven guides on Technical SEO, White-Hat Link Building, Search Intent Optimization, and Local Citations by Md. Harun or Roshid (Harun SEO).",
     url: "https://www.harunseo.com/blog",
     type: "website",
   },
