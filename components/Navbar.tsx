@@ -63,7 +63,7 @@ export default function Navbar() {
       return;
     }
 
-    const sectionIds = ["services", "case-studies", "solutions", "testimonials", "tools", "experience", "niches", "faq", "about"];
+    const sectionIds = ["services", "case-studies", "testimonials", "faq"];
     const handleScroll = () => {
       if (window.scrollY < 180) {
         setActiveSection("");
@@ -164,9 +164,6 @@ export default function Navbar() {
     { name: "About", href: "/about" },
     { name: "Services", href: "/#services", isDropdown: true },
     { name: "Case Studies", href: "/#case-studies" },
-    { name: "Solutions", href: "/#solutions" },
-    { name: "SEO Tools", href: "/#tools" },
-    { name: "Experience", href: "/#experience" },
     { name: "Reviews", href: "/#testimonials" },
     { name: "Blog", href: "/blog" },
     { name: "FAQ", href: "/#faq" },
