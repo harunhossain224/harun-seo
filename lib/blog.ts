@@ -393,6 +393,117 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "mastering-on-page-seo-checklist-google-rankings",
+    title: "Mastering On-Page SEO in 2026: Complete Checklist for Google #1 Rankings",
+    excerpt: "Step-by-step masterclass on optimizing title tags, header hierarchy, semantic entity keywords, and search intent to maximize organic CTR and rankings.",
+    date: "March 20, 2026",
+    readTime: "8 min read",
+    category: "On-Page SEO",
+    tags: ["On-Page SEO", "Meta Tags", "Header Hierarchy", "Semantic SEO", "Keyword Optimization", "CTR"],
+    featured: false,
+    author: {
+      name: "Md. Harun or Roshid",
+      role: "Senior SEO Executive",
+      agency: "ScaleUP Ads Agency",
+    },
+    tableOfContents: [
+      { id: "evolution-of-onpage-seo", text: "1. The Evolution of On-Page SEO in the AI Era" },
+      { id: "title-meta-mastery", text: "2. Title Tag & Meta Description Mastery for 60%+ CTR" },
+      { id: "header-architecture-clustering", text: "3. Header Architecture (H1-H3) & Semantic Clustering" },
+      { id: "nlp-lsi-search-intent", text: "4. NLP, LSI & Search Intent Fulfillment" },
+      { id: "image-optimization-alt", text: "5. Image Optimization & Descriptive Alt Text" },
+      { id: "internal-linking-pagerank", text: "6. Internal Linking Architecture & PageRank Flow" },
+      { id: "actionable-checklist", text: "7. The 2026 Actionable On-Page SEO Checklist" },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        content: "On-Page SEO is no longer about stuffing your target keyword three times in the first paragraph and hoping for the best. Modern search engines and AI generative models (Google Gemini, ChatGPT, Perplexity) analyze topical depth, semantic relationships between entities, and user search intent fulfillment.",
+      },
+      {
+        type: "callout",
+        title: "Golden Rule of Modern On-Page SEO",
+        content: "Write for humans first, but architect for algorithms. A perfectly optimized page answers the user's explicit query while giving search bots structured semantic signals that prove your definitive topical authority.",
+      },
+      {
+        type: "h2",
+        id: "evolution-of-onpage-seo",
+        content: "1. The Evolution of On-Page SEO in the AI Era",
+      },
+      {
+        type: "paragraph",
+        content: "With Google's Helpful Content System and AI Overviews, isolated keyword optimization has been superseded by entity-based semantic optimization. Google understands that an article about 'Technical SEO' should naturally encompass concepts like crawl budget, canonicalization, Core Web Vitals, and indexability without needing repetitive keyword placement.",
+      },
+      {
+        type: "h2",
+        id: "title-meta-mastery",
+        content: "2. Title Tag & Meta Description Mastery for 60%+ CTR",
+      },
+      {
+        type: "paragraph",
+        content: "Your title tag is the single most influential on-page ranking and click-through factor. Keep it between 50 to 60 characters to avoid truncation in Google SERPs. Place your primary target keyword toward the front, and pair it with a compelling hook or brand identifier.",
+      },
+      {
+        type: "paragraph",
+        content: "For meta descriptions, maintain a sweet spot of 130 to 155 characters. Ensure your description contains an actionable benefit, your primary entity, and a clear call-to-action (CTA) that encourages searchers to click through over competing listings.",
+      },
+      {
+        type: "h2",
+        id: "header-architecture-clustering",
+        content: "3. Header Architecture (H1-H3) & Semantic Clustering",
+      },
+      {
+        type: "paragraph",
+        content: "Every page should possess exactly ONE unique H1 tag that encapsulates the primary topic. Structure subsequent sections logically with H2 sub-headings for major chapters, and H3/H4 tags for supporting details, FAQs, and step-by-step breakdowns.",
+      },
+      {
+        type: "h2",
+        id: "nlp-lsi-search-intent",
+        content: "4. NLP, LSI & Search Intent Fulfillment",
+      },
+      {
+        type: "paragraph",
+        content: "Natural Language Processing (NLP) models evaluate whether your content genuinely answers what searchers need. Identify whether the query is informational ('how to fix crawl errors'), commercial ('best technical SEO tools'), or transactional ('hire SEO specialist'). Tailor your depth, media, and call-to-actions to match that exact intent.",
+      },
+      {
+        type: "h2",
+        id: "image-optimization-alt",
+        content: "5. Image Optimization & Descriptive Alt Text",
+      },
+      {
+        type: "paragraph",
+        content: "Uncompressed images kill page speed and hurt Core Web Vitals. Always serve next-gen formats (WebP or AVIF), specify explicit width and height dimensions to prevent layout shifts (CLS), and write descriptive, keyword-rich alt text that accurately describes the visual context for search bots and screen readers.",
+      },
+      {
+        type: "h2",
+        id: "internal-linking-pagerank",
+        content: "6. Internal Linking Architecture & PageRank Flow",
+      },
+      {
+        type: "paragraph",
+        content: "Internal links act as bridges that distribute authority across your domain. Always link contextual anchor text from high-performing pillar pages to new blog posts, and ensure every critical page is accessible within 3 clicks from the homepage.",
+      },
+      {
+        type: "h2",
+        id: "actionable-checklist",
+        content: "7. The 2026 Actionable On-Page SEO Checklist",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Single unique H1 tag with primary keyword placed early",
+          "Title tag optimized between 50-60 characters with zero template duplication",
+          "Meta description between 130-155 characters with compelling CTR hook",
+          "Keyword placed within the first 100 words of the body content",
+          "Logical H2 and H3 heading hierarchy covering semantic entity clusters",
+          "Descriptive alt text and WebP/AVIF compression for all visual assets",
+          "Contextual internal links pointing to relevant service and pillar pages",
+          "Target search intent fulfilled comprehensively without fluff or keyword stuffing",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getAllPosts(): BlogPost[] {
@@ -422,5 +533,5 @@ export function getFeaturedPost(): BlogPost | undefined {
 }
 
 export function getAllCategories(): string[] {
-  return ["All", "Technical SEO", "Link Building", "Keyword Strategy", "Local SEO"];
+  return ["All", "On-Page SEO", "Technical SEO", "Link Building", "Keyword Strategy", "Local SEO"];
 }

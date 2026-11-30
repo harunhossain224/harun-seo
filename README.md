@@ -35,6 +35,9 @@ Read comprehensive, actionable organic growth blueprints published on [Harun SEO
 4. **[Local SEO Mastery: Dominate Google 3-Pack & Local Maps in 2026](https://www.harunseo.com/blog/local-seo-mastery-dominate-google-maps-local-pack)**  
    *The definitive tactical framework for Google Business Profile (GBP) optimization, geo-targeted NAP citation consistency, and hyper-local rank dominance.*
 
+5. **[Mastering On-Page SEO in 2026: Complete Checklist for Google #1 Rankings](https://www.harunseo.com/blog/mastering-on-page-seo-checklist-google-rankings)**  
+   *Step-by-step masterclass on optimizing title tags, header hierarchy, semantic entity keywords, and search intent to maximize organic CTR and rankings.*
+
 ---
 
 ## 🛠️ Core SEO Competencies
