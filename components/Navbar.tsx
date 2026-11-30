@@ -169,6 +169,19 @@ export default function Navbar() {
     { name: "FAQ", href: "/#faq" },
   ];
 
+  const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+    if (href.startsWith("/#") && pathname === "/") {
+      e.preventDefault();
+      const targetId = href.replace("/#", "");
+      const element = document.getElementById(targetId);
+      if (element) {
+        element.scrollIntoView({ behavior: "smooth", block: "start" });
+        setActiveSection(targetId);
+        window.history.pushState(null, "", `#${targetId}`);
+      }
+    }
+  };
+
   const isLinkActive = (href: string) => {
     if (href === "/") {
       return pathname === "/" && activeSection === "";
@@ -224,8 +237,12 @@ export default function Navbar() {
                   onMouseEnter={() => setServicesDropdownOpen(true)}
                   onMouseLeave={() => setServicesDropdownOpen(false)}
                 >
-                  <button
-                    onClick={() => setServicesDropdownOpen((prev) => !prev)}
+                  <Link
+                    href="/#services"
+                    onClick={(e) => {
+                      handleNavClick(e, "/#services");
+                      setServicesDropdownOpen(false);
+                    }}
                     className={`relative px-2.5 xl:px-3 py-1.5 text-xs xl:text-sm font-medium rounded-full transition-all duration-200 flex items-center gap-1 whitespace-nowrap cursor-pointer ${
                       active || servicesDropdownOpen
                         ? "bg-gradient-to-r from-[#2A835F] to-[#12544F] text-white shadow-md shadow-[#2A835F]/30 font-semibold scale-[1.02]"
@@ -234,12 +251,23 @@ export default function Navbar() {
                     aria-expanded={servicesDropdownOpen}
                   >
                     <span>{link.name}</span>
-                    <ChevronDown
-                      className={`w-3.5 h-3.5 transition-transform duration-200 ${
-                        servicesDropdownOpen ? "rotate-180" : ""
-                      }`}
-                    />
-                  </button>
+                    <button
+                      type="button"
+                      aria-label="Toggle Services Dropdown"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        e.preventDefault();
+                        setServicesDropdownOpen((prev) => !prev);
+                      }}
+                      className="p-0.5 hover:bg-white/20 rounded cursor-pointer ml-0.5"
+                    >
+                      <ChevronDown
+                        className={`w-3.5 h-3.5 transition-transform duration-200 ${
+                          servicesDropdownOpen ? "rotate-180" : ""
+                        }`}
+                      />
+                    </button>
+                  </Link>
 
                   {/* Dropdown Megamenu */}
                   {servicesDropdownOpen && (
@@ -271,7 +299,10 @@ export default function Navbar() {
                               <Link
                                 key={item.name}
                                 href={item.href}
-                                onClick={() => setServicesDropdownOpen(false)}
+                                onClick={(e) => {
+                                  handleNavClick(e, item.href);
+                                  setServicesDropdownOpen(false);
+                                }}
                                 className="flex items-start gap-2.5 p-2 rounded-2xl dark:hover:bg-[#12544F]/50 hover:bg-[#e2f1ed] transition-all group border border-transparent dark:hover:border-[#8BBB92]/20 hover:border-emerald-600/20"
                               >
                                 <div className="w-8 h-8 rounded-xl dark:bg-[#12544F] bg-[#e2f1ed] flex items-center justify-center shrink-0 dark:text-[#8BBB92] text-[#2A835F] group-hover:bg-[#2A835F] group-hover:text-white transition-colors mt-0.5">
@@ -318,7 +349,8 @@ export default function Navbar() {
               <Link
                 key={link.name}
                 href={link.href}
-                className={`relative px-2.5 xl:px-3 py-1.5 text-xs xl:text-sm font-medium rounded-full transition-all duration-200 flex items-center whitespace-nowrap ${
+                onClick={(e) => handleNavClick(e, link.href)}
+                className={`relative px-2.5 xl:px-3 py-1.5 text-xs xl:text-sm font-medium rounded-full transition-all duration-200 flex items-center whitespace-nowrap cursor-pointer ${
                   active
                     ? "bg-gradient-to-r from-[#2A835F] to-[#12544F] text-white shadow-md shadow-[#2A835F]/30 font-semibold scale-[1.02]"
                     : "dark:text-gray-300 text-gray-700 dark:hover:text-[#8BBB92] hover:text-[#12544F] dark:hover:bg-[#2A835F]/20 hover:bg-emerald-600/10"
@@ -344,6 +376,7 @@ export default function Navbar() {
 
           <Link
             href="/#audit-form"
+            onClick={(e) => handleNavClick(e, "/#audit-form")}
             className="btn-primary text-sm font-semibold px-5 py-2.5 rounded-full flex items-center gap-2 group shadow-lg"
           >
             <span>Get Free SEO Audit</span>
@@ -404,7 +437,8 @@ export default function Navbar() {
                       <div className="pl-3 pr-1 py-2 my-1 flex flex-col gap-1.5 border-l-2 dark:border-[#2A835F]/40 border-emerald-600/20 ml-3">
                         <Link
                           href="/#services"
-                          onClick={() => {
+                          onClick={(e) => {
+                            handleNavClick(e, "/#services");
                             setMobileMenuOpen(false);
                             setMobileServicesOpen(false);
                           }}
@@ -419,7 +453,8 @@ export default function Navbar() {
                             <Link
                               key={item.name}
                               href={item.href}
-                              onClick={() => {
+                              onClick={(e) => {
+                                handleNavClick(e, item.href);
                                 setMobileMenuOpen(false);
                                 setMobileServicesOpen(false);
                               }}
@@ -440,7 +475,10 @@ export default function Navbar() {
                 <Link
                   key={link.name}
                   href={link.href}
-                  onClick={() => setMobileMenuOpen(false)}
+                  onClick={(e) => {
+                    handleNavClick(e, link.href);
+                    setMobileMenuOpen(false);
+                  }}
                   className={`text-base transition-all duration-200 py-2.5 px-3.5 rounded-xl flex items-center justify-between ${
                     active
                       ? "dark:bg-[#12544F] bg-[#e2f1ed] dark:text-emerald-300 text-[#12544F] font-bold border-l-4 border-[#2A835F] shadow-sm"
@@ -457,7 +495,10 @@ export default function Navbar() {
             })}
             <Link
               href="/#audit-form"
-              onClick={() => setMobileMenuOpen(false)}
+              onClick={(e) => {
+                handleNavClick(e, "/#audit-form");
+                setMobileMenuOpen(false);
+              }}
               className="btn-primary mt-4 w-full text-center py-3 rounded-xl font-semibold flex items-center justify-center gap-2"
             >
               <span>Get Free SEO Audit</span>
