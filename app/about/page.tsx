@@ -26,9 +26,11 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "About Md. Harun or Roshid (Harun SEO) - Senior SEO Expert",
+  title: {
+    absolute: "About Md. Harun or Roshid (Harun SEO) - Senior SEO Expert",
+  },
   description:
-    "Learn about Md. Harun or Roshid (Harun SEO), Senior SEO Specialist at ScaleUP Ads Agency with 5+ years of expertise in Technical SEO and link building.",
+    "Learn about Md. Harun or Roshid (Harun SEO), Senior SEO Specialist at ScaleUP Ads Agency with 5+ years of driving top rankings and organic growth.",
   keywords: [
     "Harun Shah",
     "Harun Shah SEO",

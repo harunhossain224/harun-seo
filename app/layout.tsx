@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.harunseo.com"),
   title: {
     default: "Md. Harun or Roshid (Harun SEO) - SEO Expert in Bangladesh",
-    template: "%s | Md. Harun or Roshid (Harun SEO)",
+    template: "%s | Harun SEO",
   },
   description:
     "Md. Harun or Roshid (Harun SEO) — Top SEO Expert in Bangladesh & Senior Specialist at ScaleUP Ads Agency. 5+ years driving Technical SEO and top rankings.",

@@ -7,9 +7,11 @@ import { getAllPosts, getAllCategories } from "@/lib/blog";
 import { Sparkles, BookOpen, ArrowRight, ShieldCheck, Flame, Calendar, Clock } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "SEO Blog & Industry Insights | Md. Harun or Roshid",
+  title: {
+    absolute: "SEO Blog & Industry Insights | Md. Harun or Roshid",
+  },
   description:
-    "Actionable, data-driven guides on Technical SEO, White-Hat Link Building, Search Intent Optimization, and Local Citations by Md. Harun or Roshid (Harun SEO).",
+    "Actionable guides on Technical SEO, White-Hat Link Building, Search Intent, and Local Citations by Md. Harun or Roshid (Harun SEO).",
   keywords: [
     "SEO Blog",
     "Technical SEO Guides",
