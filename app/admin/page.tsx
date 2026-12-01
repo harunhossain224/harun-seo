@@ -1015,10 +1015,12 @@ export default function AdminPage() {
                     className="w-full px-3 py-2.5 rounded-xl bg-[#12544F]/40 border border-[#8BBB92]/30 text-xs sm:text-sm text-white focus:outline-none"
                   >
                     <option value="Technical SEO">Technical SEO</option>
+                    <option value="On-Page SEO">On-Page SEO</option>
+                    <option value="AI SEO & GEO">AI SEO &amp; GEO</option>
+                    <option value="E-Commerce SEO">E-Commerce SEO</option>
                     <option value="Link Building">Link Building</option>
                     <option value="Keyword Strategy">Keyword Strategy</option>
                     <option value="Local SEO">Local SEO</option>
-                    <option value="On-Page SEO">On-Page SEO</option>
                   </select>
                 </div>
 

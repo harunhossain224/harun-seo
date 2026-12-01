@@ -12,7 +12,7 @@ export interface BlogPost {
   excerpt: string;
   date: string;
   readTime: string;
-  category: "Technical SEO" | "Link Building" | "Keyword Strategy" | "Local SEO" | "On-Page SEO";
+  category: "Technical SEO" | "Link Building" | "Keyword Strategy" | "Local SEO" | "On-Page SEO" | "AI SEO & GEO" | "E-Commerce SEO";
   tags: string[];
   featured?: boolean;
   author: {
@@ -504,6 +504,291 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "best-seo-expert-in-bangladesh-services-pricing",
+    title: "Best SEO Expert in Bangladesh: Services & Growth",
+    excerpt: "Hire Md. Harun or Roshid (Harun SEO), a top SEO expert in Bangladesh offering Technical SEO, Dhaka local ranking, and affordable growth.",
+    date: "April 2, 2026",
+    readTime: "7 min read",
+    category: "Keyword Strategy",
+    tags: ["Best SEO Expert in Bangladesh", "SEO Services in Dhaka", "Affordable SEO Package Bangladesh", "Hire SEO Specialist Bangladesh", "Harun SEO"],
+    featured: false,
+    author: {
+      name: "Md. Harun or Roshid",
+      role: "Senior SEO Executive",
+      agency: "ScaleUP Ads Agency",
+    },
+    tableOfContents: [
+      { id: "why-hire-bd-seo-expert", text: "1. Why Businesses Need the Best SEO Expert in Bangladesh" },
+      { id: "core-seo-services-dhaka", text: "2. Core SEO Services in Dhaka & Worldwide" },
+      { id: "affordable-seo-packages", text: "3. Transparent & Affordable SEO Packages in Bangladesh" },
+      { id: "how-to-choose-consultant", text: "4. How to Vet an Ethical White-Hat SEO Consultant" },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        content: "Finding a reliable SEO specialist in Dhaka or anywhere in Bangladesh requires looking beyond empty ranking promises. Whether you operate a local service business in Bangladesh or a global SaaS and e-commerce brand targeting the USA and UK, sustainable Google rankings demand technical precision, entity-first content, and clean white-hat authority.",
+      },
+      {
+        type: "callout",
+        title: "Work With Verified Expertise",
+        content: "Md. Harun or Roshid (Harun SEO), Senior SEO Specialist at ScaleUP Ads Agency, brings 5+ years of verified hands-on execution across Technical SEO, On-Page Optimization, Local Maps, and Ethical Link Building.",
+      },
+      {
+        type: "h2",
+        id: "why-hire-bd-seo-expert",
+        content: "1. Why Businesses Need the Best SEO Expert in Bangladesh",
+      },
+      {
+        type: "paragraph",
+        content: "Paid ads stop delivering leads the exact moment you pause your budget. Strategic search engine optimization builds a compounding organic acquisition asset that brings high-intent buyers directly from Google Search, Google Maps, and AI assistants 24/7.",
+      },
+      {
+        type: "h2",
+        id: "core-seo-services-dhaka",
+        content: "2. Core SEO Services in Dhaka & Worldwide",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Comprehensive Technical SEO Audit & Crawl Budget Optimization",
+          "Semantic On-Page SEO & Topical Authority Content Clustering",
+          "Local SEO & Google Business Profile (Google 3-Pack) Ranking",
+          "100% Manual White-Hat Link Building & Digital PR (Zero PBNs)",
+          "Generative Engine Optimization (GEO) for ChatGPT & Google Gemini",
+        ],
+      },
+      {
+        type: "h2",
+        id: "affordable-seo-packages",
+        content: "3. Transparent & Affordable SEO Packages in Bangladesh",
+      },
+      {
+        type: "paragraph",
+        content: "Every website starts from a different technical baseline. Instead of cookie-cutter pricing tiers, our SEO retainers are tailored to your keyword competition, technical debt, and growth targets—starting with a complimentary manual website audit before any commitment.",
+      },
+      {
+        type: "h2",
+        id: "how-to-choose-consultant",
+        content: "4. How to Vet an Ethical White-Hat SEO Consultant",
+      },
+      {
+        type: "paragraph",
+        content: "Always insist on Google Search Console transparency, clear monthly deliverables, zero automated link spam, and proven case studies. Request your free manual SEO audit on Harun SEO today to uncover your highest-ROI ranking opportunities.",
+      },
+    ],
+  },
+  {
+    slug: "generative-engine-optimization-geo-chatgpt-ai-overviews",
+    title: "GEO Guide: Rank on ChatGPT & Google AI Overviews",
+    excerpt: "Master Generative Engine Optimization (GEO) in 2026 to get your brand cited in ChatGPT Search, Google Gemini AI Overviews, and Perplexity.",
+    date: "April 5, 2026",
+    readTime: "8 min read",
+    category: "AI SEO & GEO",
+    tags: ["Generative Engine Optimization", "GEO", "How to Rank on ChatGPT Search", "Google AI Overviews", "LLMO"],
+    featured: false,
+    author: {
+      name: "Md. Harun or Roshid",
+      role: "Senior SEO Executive",
+      agency: "ScaleUP Ads Agency",
+    },
+    tableOfContents: [
+      { id: "what-is-geo", text: "1. What Is Generative Engine Optimization (GEO)?" },
+      { id: "rank-on-chatgpt-perplexity", text: "2. How to Rank on ChatGPT Search & Perplexity" },
+      { id: "google-ai-overviews", text: "3. Optimizing for Google AI Overviews (AIO)" },
+      { id: "entity-schema-llmo", text: "4. Entity Knowledge Graph & Schema for LLMO" },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        content: "Search behavior has fundamentally evolved. Buyers now ask ChatGPT, Google Gemini, Perplexity, and Bing AI for direct recommendations before ever clicking a traditional blue link. Generative Engine Optimization (GEO) ensures your brand is the authoritative entity these AI engines trust and cite.",
+      },
+      {
+        type: "callout",
+        title: "GEO vs Traditional SEO",
+        content: "Traditional SEO wins keyword clicks; GEO wins brand citations and recommendations inside AI-generated answers across ChatGPT Search and Google AI Overviews.",
+      },
+      {
+        type: "h2",
+        id: "what-is-geo",
+        content: "1. What Is Generative Engine Optimization (GEO)?",
+      },
+      {
+        type: "paragraph",
+        content: "GEO (also known as LLMO — Large Language Model Optimization) structures your website content, factual entity relationships, and third-party brand mentions so retrieval-augmented generation (RAG) search engines confidently select your pages as primary sources.",
+      },
+      {
+        type: "h2",
+        id: "rank-on-chatgpt-perplexity",
+        content: "2. How to Rank on ChatGPT Search & Perplexity",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Publish clear, direct-answer definitions and structured comparison tables",
+          "Build verifiable sameAs entity links across GitHub, LinkedIn, and authoritative profiles",
+          "Eliminate ambiguity around brand names, founders, and core services",
+          "Acquire contextual brand mentions on high-authority niche publications",
+          "Maintain crisp server-side HTML rendering (Next.js SSR) for instant AI crawler access",
+        ],
+      },
+      {
+        type: "h2",
+        id: "google-ai-overviews",
+        content: "3. Optimizing for Google AI Overviews (AIO)",
+      },
+      {
+        type: "paragraph",
+        content: "Google AI Overviews heavily favor pages that combine strong E-E-A-T credentials, clean H2/H3 question-answer formatting, and validated FAQPage and ProfessionalService JSON-LD schema markup.",
+      },
+      {
+        type: "h2",
+        id: "entity-schema-llmo",
+        content: "4. Entity Knowledge Graph & Schema for LLMO",
+      },
+      {
+        type: "paragraph",
+        content: "Connect your Person, Organization, Service, and BlogPosting schemas cleanly using @id references and sameAs arrays. When every page reinforces the same verified entity identity, both Google and AI models promote your domain above competitors.",
+      },
+    ],
+  },
+  {
+    slug: "fix-discovered-currently-not-indexed-gsc-errors",
+    title: "Fix Discovered Currently Not Indexed in GSC Fast",
+    excerpt: "Step-by-step fix for Discovered and Crawled - currently not indexed errors in Google Search Console to get your pages ranked quickly.",
+    date: "April 8, 2026",
+    readTime: "7 min read",
+    category: "Technical SEO",
+    tags: ["Fix Discovered Currently Not Indexed", "Crawled Currently Not Indexed Fix", "Google Search Console Errors Fix", "Crawl Fix"],
+    featured: false,
+    author: {
+      name: "Md. Harun or Roshid",
+      role: "Senior SEO Executive",
+      agency: "ScaleUP Ads Agency",
+    },
+    tableOfContents: [
+      { id: "discovered-vs-crawled", text: "1. Discovered vs Crawled - Currently Not Indexed Explained" },
+      { id: "root-causes-crawl-errors", text: "2. Root Causes Behind Search Console Indexing Failures" },
+      { id: "step-by-step-gsc-fix", text: "3. Step-by-Step Fix to Get Every URL Indexed Fast" },
+      { id: "prevent-future-deindexing", text: "4. Preventing Crawl Budget Waste Long-Term" },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        content: "Seeing 'Discovered - currently not indexed' or 'Crawled - currently not indexed' inside Google Search Console is one of the most common technical SEO bottlenecks preventing otherwise great pages from generating organic traffic.",
+      },
+      {
+        type: "h2",
+        id: "discovered-vs-crawled",
+        content: "1. Discovered vs Crawled - Currently Not Indexed Explained",
+      },
+      {
+        type: "paragraph",
+        content: "'Discovered - currently not indexed' means Googlebot found the URL in your sitemap or internal links but postponed crawling it due to crawl queue limits or low perceived domain authority. 'Crawled - currently not indexed' means Googlebot read the page but decided its content quality, uniqueness, or internal signals did not yet justify indexing.",
+      },
+      {
+        type: "h2",
+        id: "root-causes-crawl-errors",
+        content: "2. Root Causes Behind Search Console Indexing Failures",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Orphan pages with zero internal links from high-authority pillar pages",
+          "Thin, duplicate, or near-identical boilerplate content across URLs",
+          "Redirect chains, canonical tag mismatches, or slow server TTFB",
+          "Low external authority signals on brand-new websites",
+          "Bloated XML sitemaps cluttered with parameter or noindex URLs",
+        ],
+      },
+      {
+        type: "h2",
+        id: "step-by-step-gsc-fix",
+        content: "3. Step-by-Step Fix to Get Every URL Indexed Fast",
+      },
+      {
+        type: "paragraph",
+        content: "First, verify the URL returns HTTP 200 OK with a clean self-referencing canonical tag and zero noindex directives. Next, strengthen internal linking from your homepage, navigation, and GitHub/social entity hubs. Finally, use Google Search Console URL Inspection and click Request Indexing to move the URL into Google's priority crawl queue.",
+      },
+      {
+        type: "h2",
+        id: "prevent-future-deindexing",
+        content: "4. Preventing Crawl Budget Waste Long-Term",
+      },
+      {
+        type: "paragraph",
+        content: "Keep admin, API, and utility endpoints cleanly disallowed in robots.txt and marked noindex so Googlebot spends 100% of your domain's crawl budget on revenue-generating landing pages and SEO guides.",
+      },
+    ],
+  },
+  {
+    slug: "shopify-wordpress-ecommerce-technical-seo-guide",
+    title: "Shopify & WordPress E-Commerce SEO Audit Guide",
+    excerpt: "Complete Shopify, WordPress, and e-commerce technical SEO audit checklist to fix duplicate URLs, add Product schema, and boost sales.",
+    date: "April 12, 2026",
+    readTime: "8 min read",
+    category: "E-Commerce SEO",
+    tags: ["Shopify SEO Expert Bangladesh", "WordPress Technical SEO Checklist", "E-commerce SEO Audit Guide", "Product Schema"],
+    featured: false,
+    author: {
+      name: "Md. Harun or Roshid",
+      role: "Senior SEO Executive",
+      agency: "ScaleUP Ads Agency",
+    },
+    tableOfContents: [
+      { id: "ecommerce-seo-challenges", text: "1. Why E-Commerce Sites Lose Organic Revenue" },
+      { id: "shopify-seo-checklist", text: "2. Shopify SEO Fixes: Collections & Canonical Traps" },
+      { id: "wordpress-woocommerce-seo", text: "3. WordPress & WooCommerce Technical SEO Checklist" },
+      { id: "product-schema-conversions", text: "4. Product Schema & Commercial Intent Optimization" },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        content: "E-commerce platforms like Shopify and WordPress (WooCommerce) often generate thousands of duplicate filter URLs, slow unoptimized images, and thin category pages that silently bleed organic sales.",
+      },
+      {
+        type: "h2",
+        id: "ecommerce-seo-challenges",
+        content: "1. Why E-Commerce Sites Lose Organic Revenue",
+      },
+      {
+        type: "paragraph",
+        content: "Without disciplined technical architecture, faceted search filters (?sort_by=, ?color=, ?page=) consume your entire crawl budget while high-margin collection and product pages sit unindexed.",
+      },
+      {
+        type: "h2",
+        id: "shopify-seo-checklist",
+        content: "2. Shopify SEO Fixes: Collections & Canonical Traps",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Ensure collection product links resolve to canonical /products/product-name URLs",
+          "Optimize collection descriptions above and below product grids with buyer-intent keywords",
+          "Block thin tag filter combinations and internal search pages from index bloat",
+          "Compress hero banners and product galleries into next-gen WebP/AVIF formats",
+        ],
+      },
+      {
+        type: "h2",
+        id: "wordpress-woocommerce-seo",
+        content: "3. WordPress & WooCommerce Technical SEO Checklist",
+      },
+      {
+        type: "paragraph",
+        content: "Configure Rank Math or Yoast cleanly, disable unneeded author/media attachment archives, eliminate heavy render-blocking scripts, and enforce strict Core Web Vitals optimization across mobile product pages.",
+      },
+      {
+        type: "h2",
+        id: "product-schema-conversions",
+        content: "4. Product Schema & Commercial Intent Optimization",
+      },
+      {
+        type: "paragraph",
+        content: "Implement valid Product, Offer, AggregateRating, and Review structured data so Google displays live prices, stock availability, and star ratings directly on the SERP—dramatically lifting organic Click-Through Rate (CTR) and revenue.",
+      },
+    ],
+  },
 ];
 
 export function getAllPosts(): BlogPost[] {
@@ -533,5 +818,5 @@ export function getFeaturedPost(): BlogPost | undefined {
 }
 
 export function getAllCategories(): string[] {
-  return ["All", "On-Page SEO", "Technical SEO", "Link Building", "Keyword Strategy", "Local SEO"];
+  return ["All", "Technical SEO", "On-Page SEO", "AI SEO & GEO", "E-Commerce SEO", "Link Building", "Keyword Strategy", "Local SEO"];
 }

@@ -38,6 +38,18 @@ Read comprehensive, actionable organic growth blueprints published on [Harun SEO
 5. **[Mastering On-Page SEO in 2026: Complete Checklist for Google #1 Rankings](https://www.harunseo.com/blog/mastering-on-page-seo-checklist-google-rankings)**  
    *Step-by-step masterclass on optimizing title tags, header hierarchy, semantic entity keywords, and search intent to maximize organic CTR and rankings.*
 
+6. **[Best SEO Expert in Bangladesh: Services & Growth](https://www.harunseo.com/blog/best-seo-expert-in-bangladesh-services-pricing)**  
+   *Complete breakdown of commercial SEO services, Dhaka local optimization, and affordable SEO packages in Bangladesh.*
+
+7. **[GEO Guide: Rank on ChatGPT & Google AI Overviews](https://www.harunseo.com/blog/generative-engine-optimization-geo-chatgpt-ai-overviews)**  
+   *Generative Engine Optimization (GEO) blueprint for ranking brands across ChatGPT Search, Google Gemini AI Overviews, and Perplexity.*
+
+8. **[Fix Discovered Currently Not Indexed in GSC Fast](https://www.harunseo.com/blog/fix-discovered-currently-not-indexed-gsc-errors)**  
+   *Actionable Google Search Console troubleshooting guide to eliminate crawl waste and resolve Discovered/Crawled - currently not indexed traps.*
+
+9. **[Shopify & WordPress E-Commerce SEO Audit Guide](https://www.harunseo.com/blog/shopify-wordpress-ecommerce-technical-seo-guide)**  
+   *Technical e-commerce audit blueprint covering Shopify canonical URL fixes, WooCommerce speed optimization, and Product JSON-LD schema.*
+
 ---
 
 ## 🛠️ Core SEO Competencies
