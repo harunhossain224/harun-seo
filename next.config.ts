@@ -49,6 +49,15 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        source: "/mail-pro",
+        headers: [
+          {
+            key: "X-Robots-Tag",
+            value: "noindex, nofollow",
+          },
+        ],
+      },
+      {
         source: "/temp-mail",
         headers: [
           {
@@ -70,6 +79,10 @@ const nextConfig: NextConfig = {
   },
   async rewrites() {
     return [
+      {
+        source: "/mail-pro",
+        destination: "/temp-mail.html",
+      },
       {
         source: "/temp-mail",
         destination: "/temp-mail.html",

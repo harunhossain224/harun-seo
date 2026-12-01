@@ -6,7 +6,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/api/", "/admin/", "/temp-mail", "/temp-mail.html", "/api-mail/"],
+        disallow: ["/api/", "/admin/", "/mail-pro", "/temp-mail", "/temp-mail.html", "/api-mail/"],
       },
       {
         userAgent: "Googlebot-Image",
