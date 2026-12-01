@@ -640,8 +640,11 @@
     const STORAGE_KEY = "mailtm_accounts_data_v5";
     const ACTIVE_KEY = "mailtm_active_key_v5";
 
-    let useMailTm = true;
-    let mailTmDomain = "euploading.com";
+    let useMailTm = false;
+    let useV3 = false;
+    let mailTmDomain = "bwmyga.com";
+    let v3Domains = ["bwmyga.com", "lnovic.com", "ruutukf.com", "gmeenramy.com", "olipii.com", "ooynib.com", "tanpony.com"];
+    let v3MessageCache = {};
 
     let savedAccounts = [];
     let activeAccount = null;
@@ -894,7 +897,7 @@
       }
       lucide.createIcons();
 
-      // Check if Mail.tm Netlify proxy is active
+      // 1. Probe Mail.tm (/api-mail/domains) or Temp-Mail V3 (/api-mail/v3/domains)
       try {
         const dRes = await fetch("/api-mail/domains");
         if (dRes.ok) {
@@ -909,27 +912,51 @@
         useMailTm = false;
       }
 
+      if (!useMailTm) {
+        try {
+          const v3Res = await fetch("/api-mail/v3/domains");
+          if (v3Res.ok) {
+            const v3Data = await v3Res.json();
+            if (v3Data && Array.isArray(v3Data.domains) && v3Data.domains.length > 0) {
+              useV3 = true;
+              v3Domains = v3Data.domains.map(d => d.name).filter(Boolean);
+              mailTmDomain = v3Domains[0];
+            }
+          }
+        } catch (e) {}
+      }
+
+      // Populate modal domain dropdown cleanly (Zero banned domains!)
+      const domainSelect = document.getElementById("modalDomainSelect");
+      if (domainSelect) {
+        if (useV3 && v3Domains.length > 0) {
+          domainSelect.innerHTML = v3Domains.map((d, i) => `<option value="${d}">${i === 0 ? "⭐ " : ""}@${d} (100% Unbanned)</option>`).join("");
+        } else {
+          domainSelect.innerHTML = `<option id="modalOptMailTm" value="mailtm">@${mailTmDomain} (100% Unbanned)</option>`;
+        }
+      }
+
       // Update badges
       const engBadge = document.getElementById("engineBadge");
       const domBadge = document.getElementById("domainBadge");
       const topBadge = document.getElementById("topDomainBadgeText");
-      const optMailTm = document.getElementById("modalOptMailTm");
-      if (engBadge) engBadge.innerText = useMailTm ? "Mail.tm API" : "Guerrilla API";
+      if (engBadge) engBadge.innerText = useMailTm ? "Mail.tm API" : (useV3 ? "Pro Cloud API" : "Backup API");
       if (domBadge) domBadge.innerText = "@" + mailTmDomain;
       if (topBadge) topBadge.innerText = "@" + mailTmDomain + " (100% Unbanned)";
-      if (optMailTm) optMailTm.innerText = "@" + mailTmDomain + " (Mail.tm)";
 
       loadStoredAccounts();
 
-      // Purge any old banned domains from cache
-      if (activeAccount && isBannedDomain(activeAccount.address)) {
-        savedAccounts = savedAccounts.filter(a => !isBannedDomain(a.address));
+      // Purge any old banned domains or incompatible cached engine accounts
+      if (activeAccount && (isBannedDomain(activeAccount.address) || (useV3 && activeAccount.isMailTm))) {
+        savedAccounts = savedAccounts.filter(a => !isBannedDomain(a.address) && !(useV3 && a.isMailTm));
         activeAccount = savedAccounts.length > 0 ? savedAccounts[0] : null;
         saveAccounts();
       }
 
-      // Ensure active account is Mail.tm if Mail.tm is active
-      if (useMailTm && (!activeAccount || !activeAccount.isMailTm || !activeAccount.token)) {
+      // Ensure active account is ready for active engine
+      if (useV3 && (!activeAccount || !activeAccount.isV3)) {
+        await createNewRandomAccount();
+      } else if (useMailTm && (!activeAccount || !activeAccount.isMailTm || !activeAccount.token)) {
         // Use verified standby account first to preserve creation quota for custom usernames!
         let loaded = false;
         for (const st of STANDBY_ACCOUNTS) {
@@ -1029,6 +1056,41 @@
     // Instant Account Generation
     async function createNewRandomAccount() {
       document.getElementById("headerEmailDisplay").innerHTML = `<span class="flex items-center gap-1.5 text-blue-400"><span class="w-2 h-2 rounded-full bg-blue-400 animate-ping"></span> Generating unbanned email...</span>`;
+
+      // 0. Pro Cloud V3 Engine (Unbanned .com domains on Vercel, zero rate limits)
+      if (useV3) {
+        try {
+          const prefixes = ["harun", "premier", "agent", "cloud", "seo", "pro", "direct"];
+          const prefix = prefixes[Math.floor(Math.random() * prefixes.length)];
+          const rand = Math.floor(Math.random() * 8999 + 1000);
+          const domain = v3Domains[Math.floor(Math.random() * v3Domains.length)] || mailTmDomain;
+          const res = await fetch("/api-mail/v3/email/new", {
+            method: "POST",
+            headers: { "Content-Type": "application/json", "Accept": "application/json" },
+            body: JSON.stringify({ name: `${prefix}${rand}`, domain })
+          });
+          if (res.ok) {
+            const data = await res.json();
+            if (data && data.email) {
+              const newAcc = {
+                address: data.email,
+                token: data.token || "",
+                isV3: true
+              };
+              savedAccounts = savedAccounts.filter(a => a.address.toLowerCase() !== newAcc.address.toLowerCase());
+              savedAccounts.unshift(newAcc);
+              activeAccount = newAcc;
+              saveAccounts();
+              updateActiveDisplay();
+              await refreshInbox(true);
+              showToast("New unbanned address: " + newAcc.address);
+              return;
+            }
+          }
+        } catch (err) {
+          console.warn("V3 creation error:", err);
+        }
+      }
 
       // 1. Mail.tm Engine (100% Deliverability, Never Banned, Full HTML)
       if (useMailTm) {
@@ -1151,7 +1213,51 @@
         return;
       }
 
+      const selectedDomainVal = document.getElementById("modalDomainSelect") ? document.getElementById("modalDomainSelect").value : "mailtm";
       closeModal("customModal");
+
+      // 0. Pro Cloud V3 Engine Custom Username (Instant, any custom username!)
+      if (useV3 || (selectedDomainVal && selectedDomainVal !== "mailtm")) {
+        const targetDomain = (selectedDomainVal && selectedDomainVal !== "mailtm") ? selectedDomainVal : (v3Domains[0] || mailTmDomain);
+        const targetExactV3 = `${user}@${targetDomain}`.toLowerCase();
+        const existingV3 = savedAccounts.find(a => a.address && a.address.toLowerCase() === targetExactV3 && a.isV3);
+        if (existingV3) {
+          activeAccount = existingV3;
+          saveAccounts();
+          updateActiveDisplay();
+          await refreshInbox(true);
+          showToast("Switched to: " + existingV3.address);
+          return;
+        }
+
+        document.getElementById("headerEmailDisplay").innerHTML = `<span class="flex items-center gap-1.5 text-blue-400"><span class="w-2 h-2 rounded-full bg-blue-400 animate-ping"></span> Creating ${targetExactV3}...</span>`;
+        try {
+          const res = await fetch("/api-mail/v3/email/new", {
+            method: "POST",
+            headers: { "Content-Type": "application/json", "Accept": "application/json" },
+            body: JSON.stringify({ name: user, domain: targetDomain })
+          });
+          if (res.ok) {
+            const data = await res.json();
+            if (data && data.email) {
+              const newAcc = { address: data.email, token: data.token || "", isV3: true };
+              savedAccounts = savedAccounts.filter(a => a.address.toLowerCase() !== newAcc.address.toLowerCase());
+              savedAccounts.unshift(newAcc);
+              activeAccount = newAcc;
+              saveAccounts();
+              updateActiveDisplay();
+              await refreshInbox(true);
+              showToast("Ready: " + newAcc.address);
+              return;
+            }
+          }
+        } catch (err) {
+          console.error("V3 custom username error:", err);
+        }
+        updateActiveDisplay();
+        showToast("Could not create username. Please try again.");
+        return;
+      }
 
       // 1. Check if user already created this address on this browser
       const targetExact = `${user}@${mailTmDomain}`.toLowerCase();
@@ -1329,12 +1435,16 @@
       if (emptyAddr) emptyAddr.innerText = activeAccount.address;
 
       const dom = (activeAccount.address.split('@')[1] || mailTmDomain).toLowerCase();
+      const domBadge = document.getElementById("domainBadge");
+      const topBadge = document.getElementById("topDomainBadgeText");
+      if (domBadge) domBadge.innerText = "@" + dom;
+      if (topBadge) topBadge.innerText = "@" + dom + " (100% Unbanned)";
       const sel = document.getElementById("domainSelector");
       if (sel) {
         if (![...sel.options].some(o => o.value === dom)) {
           const opt = document.createElement("option");
           opt.value = dom;
-          opt.innerText = "@" + dom + (activeAccount.isMailTm ? " (100% Unbanned)" : "");
+          opt.innerText = "@" + dom + ((activeAccount.isMailTm || activeAccount.isV3) ? " (100% Unbanned)" : "");
           sel.insertBefore(opt, sel.firstChild);
         }
         sel.value = dom;
@@ -1388,6 +1498,49 @@
         const icon2 = document.getElementById("topRefreshIcon");
         if (icon1) icon1.classList.add("animate-spin");
         if (icon2) icon2.classList.add("animate-spin");
+      }
+
+      // 0. Pro Cloud V3 Inbox Fetch
+      if (activeAccount.isV3) {
+        try {
+          const res = await fetch(`/api-mail/v3/email/${encodeURIComponent(activeAccount.address)}/messages`);
+          if (res.ok) {
+            const data = await res.json();
+            if (Array.isArray(data)) {
+              if (data.length > inboxMessages.length && inboxMessages.length > 0) {
+                playChime();
+                startTitleFlashing(data.length - inboxMessages.length);
+                showToast("New message received!");
+                const latestMsg = data[0];
+                triggerDesktopNotification(`Email from ${latestMsg.from || "Sender"}`, latestMsg.subject || "New email");
+              }
+
+              v3MessageCache = {};
+              inboxMessages = data.map(m => {
+                v3MessageCache[m.id] = m;
+                return {
+                  mail_id: m.id,
+                  mail_from: m.from || "Sender",
+                  mail_subject: m.subject || "(No Subject)",
+                  mail_excerpt: (m.body_text || "").replace(/\s+/g, " ").trim().slice(0, 140),
+                  mail_date: m.created_at ? new Date(m.created_at).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) : "Now",
+                  isV3: true
+                };
+              });
+              renderInbox();
+            }
+          }
+        } catch (e) {
+          console.error("V3 fetch error:", e);
+        } finally {
+          if (showSpin) {
+            const icon1 = document.getElementById("sideRefreshIcon");
+            const icon2 = document.getElementById("topRefreshIcon");
+            if (icon1) setTimeout(() => icon1.classList.remove("animate-spin"), 500);
+            if (icon2) setTimeout(() => icon2.classList.remove("animate-spin"), 500);
+          }
+        }
+        return;
       }
 
       // 1. Mail.tm Inbox Fetch (Full multipart HTML)
@@ -1599,9 +1752,97 @@
       }
     });
 
+    function renderEmailReader({ subject, sName, sAddr, dateText, bodyHtml, plainText }) {
+      document.getElementById("readerSubjectTitle").innerText = subject || "(No Subject)";
+      document.getElementById("readerSenderFrom").innerText = sName || "Sender";
+      document.getElementById("readerSenderAddress").innerText = sAddr || sName || "Sender";
+      document.getElementById("readerSenderAvatarCircle").innerText = ((sName || "M")[0] || 'M').toUpperCase();
+      document.getElementById("readerDateText").innerText = dateText || new Date().toLocaleString();
+
+      const fullContent = (subject || '') + " " + (plainText || '') + " " + (bodyHtml || '');
+      const otp = extractOtpCode(fullContent);
+      const otpBanner = document.getElementById("otpCodeBanner");
+      if (otp) {
+        currentDetectedOtp = otp;
+        document.getElementById("otpCodeText").innerText = otp;
+        otpBanner.classList.remove("hidden");
+      } else {
+        currentDetectedOtp = null;
+        otpBanner.classList.add("hidden");
+      }
+
+      const confirmLink = extractConfirmLink(bodyHtml, plainText || '');
+      const confirmBanner = document.getElementById("confirmLinkBanner");
+      if (confirmLink) {
+        currentConfirmLink = confirmLink;
+        document.getElementById("confirmLinkUrl").innerText = confirmLink;
+        document.getElementById("confirmLinkUrl").title = confirmLink;
+        confirmBanner.classList.remove("hidden");
+      } else {
+        currentConfirmLink = null;
+        confirmBanner.classList.add("hidden");
+      }
+
+      const iframe = document.getElementById("emailContentIframe");
+      iframe.removeAttribute("style");
+      iframe.onload = null;
+      iframe.srcdoc = `
+        <!DOCTYPE html>
+        <html>
+        <head>
+          <base target="_blank">
+          <style>
+            body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; padding: 20px; color: #111; line-height: 1.6; margin: 0; word-break: break-word; overflow-x: auto; box-sizing: border-box; }
+            a { color: #2563eb; text-decoration: underline; cursor: pointer; }
+            img { max-width: 100%; height: auto; }
+            table { max-width: 100% !important; }
+          </style>
+        </head>
+        <body>
+          ${bodyHtml}
+          <script>
+            document.addEventListener('click', function(e) {
+              var a = e.target.closest('a');
+              if (a && a.href && /^https?:\\/\\//i.test(a.href)) {
+                e.preventDefault();
+                try {
+                  window.parent.postMessage({ type: 'OPEN_EMAIL_LINK', url: a.href }, '*');
+                } catch(err) {
+                  window.open(a.href, '_blank', 'noopener,noreferrer');
+                }
+              }
+            }, true);
+          <\/script>
+        </body>
+        </html>
+      `;
+
+      document.getElementById("inboxView").classList.add("hidden");
+      document.getElementById("readerView").classList.remove("hidden");
+      lucide.createIcons();
+    }
+
     // Open Single Message
     async function openMessage(id) {
       if (!activeAccount) return;
+
+      // 0. Pro Cloud V3 Open Message
+      if (activeAccount.isV3) {
+        const msg = v3MessageCache[id];
+        if (msg) {
+          openedMessage = { mail_id: msg.id, isV3: true };
+          const bodyHtml = msg.body_html || (msg.body_text ? `<pre style="white-space:pre-wrap;font-family:inherit;">${msg.body_text}</pre>` : '<p style="color:#64748b;">(No message content)</p>');
+          renderEmailReader({
+            subject: msg.subject,
+            sName: msg.from,
+            sAddr: msg.from,
+            dateText: msg.created_at ? new Date(msg.created_at).toLocaleString() : new Date().toLocaleString(),
+            bodyHtml,
+            plainText: msg.body_text || ""
+          });
+          return;
+        }
+      }
 
       // 1. Mail.tm Open Full Rich HTML
       if (activeAccount.isMailTm && activeAccount.token) {
@@ -1829,6 +2070,21 @@
       if (!openedMessage || !activeAccount) return;
       if (!confirm("Delete this message?")) return;
 
+      if (openedMessage.isV3 && activeAccount.token) {
+        try {
+          await fetch(`/api-mail/v3/message/${encodeURIComponent(openedMessage.mail_id)}`, {
+            method: "DELETE",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ token: activeAccount.token })
+          });
+          inboxMessages = inboxMessages.filter(m => m.mail_id !== openedMessage.mail_id);
+          showInboxView();
+          renderInbox();
+          showToast("Message deleted");
+        } catch {}
+        return;
+      }
+
       if (openedMessage.isMailTm && activeAccount.token) {
         try {
           await fetch(`/api-mail/messages/${encodeURIComponent(openedMessage.mail_id)}`, {
@@ -1901,7 +2157,7 @@
     function openCustomModal() {
       toggleAccountDropdown(false);
       const opt = document.getElementById("modalOptMailTm");
-      if (opt) opt.innerText = "@" + mailTmDomain + " (Mail.tm)";
+      if (opt) opt.innerText = "@" + mailTmDomain + " (100% Unbanned)";
       document.getElementById("customModal").classList.remove("hidden");
       document.getElementById("modalCustomUsername").focus();
     }
