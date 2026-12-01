@@ -48,6 +48,36 @@ const nextConfig: NextConfig = {
           },
         ],
       },
+      {
+        source: "/temp-mail",
+        headers: [
+          {
+            key: "X-Robots-Tag",
+            value: "noindex, nofollow",
+          },
+        ],
+      },
+      {
+        source: "/temp-mail.html",
+        headers: [
+          {
+            key: "X-Robots-Tag",
+            value: "noindex, nofollow",
+          },
+        ],
+      },
+    ];
+  },
+  async rewrites() {
+    return [
+      {
+        source: "/temp-mail",
+        destination: "/temp-mail.html",
+      },
+      {
+        source: "/api-mail/:path*",
+        destination: "https://api.mail.tm/:path*",
+      },
     ];
   },
 };
