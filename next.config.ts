@@ -74,10 +74,6 @@ const nextConfig: NextConfig = {
         source: "/temp-mail",
         destination: "/temp-mail.html",
       },
-      {
-        source: "/api-mail/:path*",
-        destination: "https://api.mail.tm/:path*",
-      },
     ];
   },
 };
