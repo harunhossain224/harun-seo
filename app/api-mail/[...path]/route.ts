@@ -1,5 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 
+export const runtime = "edge";
+
 const MAIL_TM_BASE = "https://api.mail.tm";
 
 interface RouteContext {
@@ -30,12 +32,21 @@ async function proxyToMailTm(request: NextRequest, context: RouteContext): Promi
   const body = method !== "GET" && method !== "HEAD" ? await request.text() : undefined;
 
   try {
-    const upstream = await fetch(targetUrl, {
+    let upstream = await fetch(targetUrl, {
       method,
       headers,
       body: body && body.length > 0 ? body : undefined,
       cache: "no-store",
     });
+
+    if (upstream.status === 403) {
+      upstream = await fetch(`https://pro-tempmail.netlify.app/api-mail/${path.join("/")}${search}`, {
+        method,
+        headers,
+        body: body && body.length > 0 ? body : undefined,
+        cache: "no-store",
+      });
+    }
 
     const responseText = await upstream.text();
     const resHeaders = new Headers();
