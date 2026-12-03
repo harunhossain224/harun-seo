@@ -183,20 +183,24 @@ export const MULTILINGUAL_CONTENT = {
 
   // 2. Services Overview
   services: {
-    en: `Harun offers comprehensive, high-ROI SEO solutions:\n\n` +
-      `1. 🔧 Technical SEO Diagnostics: Crawl errors, GSC indexing issues, robots.txt, sitemaps, canonical tags & Core Web Vitals.\n` +
-      `2. 🔗 High-Authority Link Building: 100% manual white-hat backlinks (Web 2.0, niche citations, outreach; zero PBNs).\n` +
-      `3. 🎯 Keyword Research & Intent Mapping: Uncovering commercial, high-converting search keywords.\n` +
-      `4. 📍 Local SEO & Google Business Profile: Dominating Google Maps 3-Pack rankings.\n` +
-      `5. 🛍️ eCommerce SEO: Shopify, WooCommerce, WordPress & custom web platforms.\n` +
-      `6. 📊 Monthly SEO Retainers: Continuous GSC tracking and weekly/monthly performance reporting.`,
-    bn: `হারুন আপনার ওয়েবসাইটের জন্য পূর্ণাঙ্গ এসইও সমাধান দিয়ে থাকেন:\n\n` +
-      `১. 🔧 টেকনিক্যাল এসইও (ক্রলিং ও ইনডেক্সিং এরর ফিক্স, সাইটম্যাপ, ক্যানোনিকাল ট্যাগ)\n` +
-      `২. 🔗 হোয়াইট-হ্যাট ব্যাকলিংক ও লিঙ্ক বিল্ডিং (১০০% ম্যানুয়াল, জিরো PBN)\n` +
-      `৩. 🎯 কিওয়ার্ড রিসার্চ ও সার্চ ইনটেন্ট ম্যাপিং\n` +
-      `৪. 📍 লোকাল এসইও ও গুগল বিজনেস প্রোফাইল (ম্যাপ প্যাক র‍্যাংকিং)\n` +
-      `৫. 🛍️ ই-কমার্স এসইও (Shopify, WordPress/WooCommerce)\n` +
-      `৬. 📊 মান্থলি ফুল এসইও ম্যানেজমেন্ট ও সার্বক্ষণিক ট্র্যাকিং।`,
+    en: `Md. Harun or Roshid (Harun SEO) offers 9 specialized SEO solutions:\n\n` +
+      `1. 🎯 On-Page SEO & Metadata Optimization: CTR-focused titles, meta descriptions, H1-H3 hierarchy, internal linking & image alt tuning.\n` +
+      `2. 🧠 Semantic & Holistic On-Page SEO: Topical authority clusters, entity optimization & advanced JSON-LD schema.\n` +
+      `3. 🔧 Technical SEO & Crawl Budget: Crawl errors, GSC indexing fixes, sitemaps, canonical tags & Core Web Vitals.\n` +
+      `4. 🤖 AI-First SEO & GEO: Ranking in ChatGPT Search, Google Gemini AI Overviews (AIO) & Perplexity.\n` +
+      `5. 📍 Local SEO & Google Maps Booster: Dominating Google Business Profile & Map 3-Pack.\n` +
+      `6. 🔗 White-Hat Link Building & PR: 100% manual high-DA backlinks (zero PBNs).\n` +
+      `7. 🧩 CMS & E-Commerce SEO: WordPress, Shopify, Webflow, Wix & Next.js technical optimization.\n` +
+      `8. 🎬 YouTube & Video SEO: Ranking videos on YouTube & Google Video SERPs.`,
+    bn: `মোঃ হারুন অর রশিদ (Harun SEO) ৯টি বিশেষায়িত এসইও সার্ভিস দিয়ে থাকেন:\n\n` +
+      `১. 🎯 On-Page SEO ও Metadata অপ্টিমাইজেশন (Title, Meta Description, H1-H3, Internal Linking ও Image Alt)\n` +
+      `২. 🧠 Semantic & Holistic SEO (Topical Authority ক্লাস্টার ও Schema মার্কআপ)\n` +
+      `৩. 🔧 টেকনিক্যাল এসইও (GSC ক্রল/ইনডেক্সিং এরর ফিক্স, সাইটম্যাপ, ক্যানোনিকাল ও Core Web Vitals)\n` +
+      `৪. 🤖 AI-First SEO ও GEO (ChatGPT Search, Google Gemini AI Overviews ও Perplexity র‍্যাংকিং)\n` +
+      `৫. 📍 লোকাল এসইও ও গুগল ম্যাপস 3-Pack বুস্টার (Google Business Profile)\n` +
+      `৬. 🔗 হোয়াইট-হ্যাট ব্যাকলিংক ও PR (১০০% ম্যানুয়াল হাই-DA লিংক, জিরো PBN)\n` +
+      `৭. 🛍️ CMS ও ই-কমার্স এসইও (WordPress, Shopify, Webflow, Wix ও WooCommerce)\n` +
+      `৮. 🎬 YouTube ও ভিডিও এসইও।`,
     ar: `يقدم هارون خدمات سيو شاملة لنمو مستدام:\n\n` +
       `1. 🔧 السيو التقني (Technical SEO): حل مشاكل الزحف والفهرسة، ملفات sitemap و robots.txt، وسرعة الموقع.\n` +
       `2. 🔗 بناء الروابط الخلفية الآمنة: روابط يدوية 100% عالية الجودة بدون أي شبكات PBN خطرة.\n` +
@@ -606,6 +610,17 @@ export function synthesizeAnswer(query: string, sessionLang?: string): string {
     clean.includes("servicios") ||
     clean.includes("leistungen") ||
     clean.includes("technical seo") ||
+    clean.includes("on-page") ||
+    clean.includes("on page") ||
+    clean.includes("onpage") ||
+    clean.includes("meta tag") ||
+    clean.includes("geo") ||
+    clean.includes("chatgpt") ||
+    clean.includes("shopify") ||
+    clean.includes("wordpress") ||
+    clean.includes("local seo") ||
+    clean.includes("google maps") ||
+    clean.includes("youtube") ||
     clean.includes("backlink")
   ) {
     return MULTILINGUAL_CONTENT.services[lang] || MULTILINGUAL_CONTENT.services.bn;

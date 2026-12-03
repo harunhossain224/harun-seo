@@ -11,6 +11,9 @@ import {
   RotateCcw,
   ChevronDown,
   Globe,
+  ClipboardCheck,
+  CheckCircle2,
+  Loader2,
 } from "lucide-react";
 import { synthesizeAnswer, HARUN_PROFILE, detectLanguage } from "@/lib/aiKnowledge";
 
@@ -21,17 +24,28 @@ interface ChatMessage {
   timestamp: string;
 }
 
+const WELCOME_TEXT =
+  "Hello! 👋 I am **Harun SEO AI Agent**, representing Md. Harun or Roshid.\n\n• Ask anything about Harun's SEO services, experience, or pricing\n• Paste any website URL (e.g. `harunseo.com`) for an instant **Live SEO Audit** 🔍\n• Click **Book Free Audit** below to send your site directly to Harun!\n\nবাংলা, বাংলিশ, English বা যেকোনো ভাষায় প্রশ্ন করুন।";
+
 export default function AIChatWidget() {
   const [isOpen, setIsOpen] = useState(false);
   const [inputText, setInputText] = useState("");
   const [isTyping, setIsTyping] = useState(false);
   const [isScrolledUp, setIsScrolledUp] = useState(false);
   const [sessionLang, setSessionLang] = useState<string>("bn");
+  const [showAuditForm, setShowAuditForm] = useState(false);
+  const [auditSubmitting, setAuditSubmitting] = useState(false);
+  const [auditDraft, setAuditDraft] = useState({
+    name: "",
+    email: "",
+    website: "",
+    service: "On-Page SEO & Metadata Optimization",
+  });
   const [messages, setMessages] = useState<ChatMessage[]>([
     {
       id: "welcome",
       sender: "bot",
-      text: "Hello! 👋 I am Md. Harun or Roshid's AI SEO Assistant.\n\nAsk me anything in English, বাংলা, العربية, हिन्दी, or any language! I can help with Harun's SEO services, technical audits, ranking strategies, or pricing.",
+      text: WELCOME_TEXT,
       timestamp: "Just now",
     },
   ]);
@@ -75,22 +89,90 @@ export default function AIChatWidget() {
   }, [messages, isTyping]);
 
   const quickPrompts = [
+    "Scan harunseo.com SEO",
+    "Book Free Manual Audit",
     "Who is Md. Harun or Roshid?",
-    "What SEO services do you offer?",
-    "How do I get a free SEO audit?",
-    "What is your pricing & packages?",
+    "On-Page & Technical SEO services?",
     "বাংলায় পরামর্শ পেতে পারি?",
-    "كيف يمكنك تحسين موقعي؟",
-    "वेबसाइट रैंक कैसे करें?",
-    "How to contact Harun directly?",
+    "What is your pricing?",
   ];
+
+  const handleBookAuditSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (auditSubmitting) return;
+    setAuditSubmitting(true);
+    try {
+      const res = await fetch("/api/audit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          ...auditDraft,
+          message: "Submitted via Harun SEO AI Agent chat",
+        }),
+      });
+      const data = await res.json();
+      if (res.ok && data?.success) {
+        setShowAuditForm(false);
+        setMessages((prev) => [
+          ...prev,
+          {
+            id: Date.now().toString(),
+            sender: "bot",
+            text:
+              sessionLang === "bn"
+                ? `✅ ধন্যবাদ **${auditDraft.name}**! আপনার **${auditDraft.website}** সাইটের ফ্রি SEO অডিট রিকোয়েস্ট Md. Harun or Roshid-এর কাছে পাঠানো হয়েছে। ২৪ ঘণ্টার মধ্যে রিপোর্ট পাবেন!`
+                : `✅ Thank you **${auditDraft.name}**! Your Free SEO Audit request for **${auditDraft.website}** has been sent directly to Md. Harun or Roshid. Expect your manual report within 24 hours!`,
+            timestamp: new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }),
+          },
+        ]);
+        setAuditDraft({
+          name: "",
+          email: "",
+          website: "",
+          service: "On-Page SEO & Metadata Optimization",
+        });
+      } else {
+        setMessages((prev) => [
+          ...prev,
+          {
+            id: Date.now().toString(),
+            sender: "bot",
+            text: `⚠️ ${data?.error || "Could not submit your request. Please verify your email and URL."}`,
+            timestamp: new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }),
+          },
+        ]);
+      }
+    } catch {
+      setMessages((prev) => [
+        ...prev,
+        {
+          id: Date.now().toString(),
+          sender: "bot",
+          text: `⚠️ Could not submit right now. Please message Harun directly on WhatsApp (${HARUN_PROFILE.whatsapp}).`,
+          timestamp: new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }),
+        },
+      ]);
+    } finally {
+      setAuditSubmitting(false);
+    }
+  };
 
   const handleSendMessage = async (textToSend?: string) => {
     const text = (textToSend || inputText).trim();
     if (!text || isTyping) return;
 
-    const detected = detectLanguage(text);
+    if (text === "Book Free Manual Audit") {
+      setShowAuditForm(true);
+      return;
+    }
+
+    const detected = detectLanguage(text, sessionLang);
     setSessionLang(detected);
+
+    const historyPayload = messages.slice(-8).map((m) => ({
+      sender: m.sender,
+      text: m.text,
+    }));
 
     const userMessage: ChatMessage = {
       id: Date.now().toString(),
@@ -109,11 +191,15 @@ export default function AIChatWidget() {
     }, 50);
 
     try {
-      // 1. Attempt API call to /api/chat (Supports Gemini/OpenAI in any language)
+      // Call AI Agent API (Gemini 2.5 Flash / Live URL SEO Scanner / Verified Profile Engine)
       const response = await fetch("/api/chat", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ message: text, sessionLang: detected }),
+        body: JSON.stringify({
+          message: text,
+          sessionLang: detected,
+          history: historyPayload,
+        }),
       });
 
       let botReplyText = "";
@@ -164,10 +250,11 @@ export default function AIChatWidget() {
       {
         id: "welcome-reset",
         sender: "bot",
-        text: "Hello! 👋 I am Md. Harun or Roshid's AI SEO Assistant.\n\nAsk me anything in English, বাংলা, العربية, हिन्दी, or any language! How can I help your website today?",
+        text: WELCOME_TEXT,
         timestamp: "Just now",
       },
     ]);
+    setShowAuditForm(false);
     setIsScrolledUp(false);
   };
 
@@ -194,7 +281,7 @@ export default function AIChatWidget() {
             <span className="text-xs font-bold text-white tracking-wide flex items-center gap-1.5">
               Ask Harun SEO AI <Sparkles className="w-3 h-3 text-[#8BBB92]" />
             </span>
-            <span className="text-[10px] text-emerald-300 font-medium">Online • All Languages (বাংলা, En, Ar)</span>
+            <span className="text-[10px] text-emerald-300 font-medium">AI Agent • Live Audit &amp; All Languages</span>
           </div>
         </button>
       )}
@@ -217,11 +304,11 @@ export default function AIChatWidget() {
 
               <div>
                 <h3 className="text-sm font-bold tracking-tight text-white flex items-center gap-1.5">
-                  Harun SEO AI Assistant
+                  Harun SEO AI Agent
                 </h3>
                 <p className="text-[10.5px] text-emerald-300 font-medium flex items-center gap-1">
                   <Globe className="w-3 h-3 text-emerald-400" />
-                  Multilingual • বাংলা, English, العربية
+                  Live Site Audit • বাংলা, English, العربية
                 </p>
               </div>
             </div>
@@ -334,9 +421,75 @@ export default function AIChatWidget() {
             </button>
           )}
 
-          {/* WhatsApp Direct Strip */}
+          {/* In-Chat Free Audit Lead Form */}
+          {showAuditForm && (
+            <form
+              onSubmit={handleBookAuditSubmit}
+              className="px-4 py-3 dark:bg-[#12544F]/40 bg-emerald-50 border-t dark:border-[#8BBB92]/25 border-emerald-200 space-y-2 shrink-0 text-xs"
+            >
+              <div className="flex items-center justify-between">
+                <span className="font-bold dark:text-[#8BBB92] text-[#12544F] flex items-center gap-1.5">
+                  <ClipboardCheck className="w-3.5 h-3.5" />
+                  Free Manual SEO Audit Request
+                </span>
+                <button
+                  type="button"
+                  onClick={() => setShowAuditForm(false)}
+                  className="text-gray-400 hover:text-white cursor-pointer"
+                  aria-label="Close audit form"
+                >
+                  <X className="w-3.5 h-3.5" />
+                </button>
+              </div>
+              <div className="grid grid-cols-2 gap-2">
+                <input
+                  type="text"
+                  required
+                  placeholder="Your Name"
+                  value={auditDraft.name}
+                  onChange={(e) => setAuditDraft({ ...auditDraft, name: e.target.value })}
+                  className="px-2.5 py-1.5 rounded-lg dark:bg-[#092328] bg-white border dark:border-white/10 border-gray-200 dark:text-white text-gray-800"
+                />
+                <input
+                  type="email"
+                  required
+                  placeholder="Email Address"
+                  value={auditDraft.email}
+                  onChange={(e) => setAuditDraft({ ...auditDraft, email: e.target.value })}
+                  className="px-2.5 py-1.5 rounded-lg dark:bg-[#092328] bg-white border dark:border-white/10 border-gray-200 dark:text-white text-gray-800"
+                />
+              </div>
+              <div className="flex items-center gap-2">
+                <input
+                  type="text"
+                  required
+                  placeholder="Website URL (e.g. yoursite.com)"
+                  value={auditDraft.website}
+                  onChange={(e) => setAuditDraft({ ...auditDraft, website: e.target.value })}
+                  className="flex-1 px-2.5 py-1.5 rounded-lg dark:bg-[#092328] bg-white border dark:border-white/10 border-gray-200 dark:text-white text-gray-800"
+                />
+                <button
+                  type="submit"
+                  disabled={auditSubmitting}
+                  className="px-3 py-1.5 rounded-lg bg-[#2A835F] hover:bg-[#12544F] text-white font-bold flex items-center gap-1 cursor-pointer disabled:opacity-50"
+                >
+                  {auditSubmitting ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <CheckCircle2 className="w-3.5 h-3.5" />}
+                  <span>Send</span>
+                </button>
+              </div>
+            </form>
+          )}
+
+          {/* Action & WhatsApp Strip */}
           <div className="px-4 py-2 dark:bg-[#092328] bg-gray-50 border-t dark:border-white/5 border-gray-200 flex items-center justify-between shrink-0 select-none">
-            <span className="text-[11px] text-gray-500 dark:text-gray-400">Want to speak to Harun now?</span>
+            <button
+              type="button"
+              onClick={() => setShowAuditForm((prev) => !prev)}
+              className="inline-flex items-center gap-1.5 text-[11px] font-bold text-[#2A835F] dark:text-[#8BBB92] hover:underline cursor-pointer"
+            >
+              <ClipboardCheck className="w-3.5 h-3.5" />
+              <span>Book Free Audit</span>
+            </button>
             <a
               href={HARUN_PROFILE.whatsappUrl}
               target="_blank"
