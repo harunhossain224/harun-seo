@@ -12,33 +12,21 @@ export async function GET() {
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>${baseUrl}/harun-shah.png</image:loc>
-      <image:title>Harun Shah - Senior SEO Specialist</image:title>
-      <image:caption>Harun Shah (Harun Sha / Md. Harun or Roshid / Harun SEO) - Senior SEO Executive at ScaleUP Ads Agency</image:caption>
-      <image:geo_location>Dhaka, Bangladesh</image:geo_location>
-    </image:image>
-    <image:image>
       <image:loc>${baseUrl}/harun-seo.png</image:loc>
-      <image:title>Harun SEO - Md Harun or Roshid SEO Specialist</image:title>
-      <image:caption>Official Portfolio Photo of Md. Harun or Roshid (Harun SEO), Senior SEO Specialist at ScaleUP Ads Agency</image:caption>
-      <image:geo_location>Dhaka, Bangladesh</image:geo_location>
-    </image:image>
-    <image:image>
-      <image:loc>${baseUrl}/harun.png</image:loc>
-      <image:title>Harun - Md. Harun or Roshid Official Photo</image:title>
-      <image:caption>Harun (Md. Harun or Roshid) Official Portrait and SEO Specialist Profile</image:caption>
-      <image:geo_location>Dhaka, Bangladesh</image:geo_location>
-    </image:image>
-    <image:image>
-      <image:loc>${baseUrl}/harun-sha.png</image:loc>
-      <image:title>Harun Sha - Senior SEO Executive</image:title>
-      <image:caption>Harun Sha (Md. Harun or Roshid) - Senior SEO Executive at ScaleUP Ads Agency</image:caption>
+      <image:title>Harun SEO - Senior SEO Expert in Bangladesh</image:title>
+      <image:caption>Official Portfolio Photo of Md. Harun or Roshid (Harun SEO), Senior Technical SEO Specialist at ScaleUP Ads Agency</image:caption>
       <image:geo_location>Dhaka, Bangladesh</image:geo_location>
     </image:image>
     <image:image>
       <image:loc>${baseUrl}/md-harun-or-roshid.png</image:loc>
-      <image:title>Md. Harun or Roshid - Senior SEO Specialist</image:title>
-      <image:caption>Md. Harun or Roshid Official SEO Executive Portfolio Photo</image:caption>
+      <image:title>Md. Harun or Roshid - Technical & On-Page SEO Specialist</image:title>
+      <image:caption>Md. Harun or Roshid Official SEO Expert Profile in Dhaka, Bangladesh</image:caption>
+      <image:geo_location>Dhaka, Bangladesh</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>${baseUrl}/harun.png</image:loc>
+      <image:title>Md. Harun or Roshid (Harun SEO) Portrait</image:title>
+      <image:caption>Md. Harun or Roshid — SEO & Generative Engine Optimization Specialist</image:caption>
       <image:geo_location>Dhaka, Bangladesh</image:geo_location>
     </image:image>
   </url>
@@ -48,27 +36,15 @@ export async function GET() {
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>${baseUrl}/harun-shah.png</image:loc>
-      <image:title>Harun Shah - SEO Specialist Biography Photo</image:title>
-      <image:caption>Harun Shah (Harun Sha) Senior SEO Executive Profile</image:caption>
-      <image:geo_location>Dhaka, Bangladesh</image:geo_location>
-    </image:image>
-    <image:image>
       <image:loc>${baseUrl}/harun-seo.png</image:loc>
-      <image:title>About Harun SEO - Md Harun or Roshid</image:title>
-      <image:caption>Md. Harun or Roshid Senior SEO Executive Profile Photo</image:caption>
+      <image:title>About Harun SEO - Md. Harun or Roshid</image:title>
+      <image:caption>Md. Harun or Roshid Senior SEO Specialist Biography Photo</image:caption>
       <image:geo_location>Dhaka, Bangladesh</image:geo_location>
     </image:image>
     <image:image>
-      <image:loc>${baseUrl}/harun.png</image:loc>
-      <image:title>Harun Profile Photo</image:title>
-      <image:caption>Harun (Md. Harun or Roshid) Biography Photo</image:caption>
-      <image:geo_location>Dhaka, Bangladesh</image:geo_location>
-    </image:image>
-    <image:image>
-      <image:loc>${baseUrl}/harun-sha.png</image:loc>
-      <image:title>Harun Sha About Photo</image:title>
-      <image:caption>Harun Sha Senior SEO Executive Profile</image:caption>
+      <image:loc>${baseUrl}/md-harun-or-roshid.png</image:loc>
+      <image:title>Md. Harun or Roshid - About Senior SEO Specialist Bangladesh</image:title>
+      <image:caption>Official Biography Portrait of Md. Harun or Roshid (Harun SEO)</image:caption>
       <image:geo_location>Dhaka, Bangladesh</image:geo_location>
     </image:image>
   </url>

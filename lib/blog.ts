@@ -35,7 +35,13 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "March 15, 2026",
     readTime: "7 min read",
     category: "Technical SEO",
-    tags: ["Technical SEO", "Crawl Budget", "Google Search Console", "Sitemaps", "Indexing"],
+    tags: [
+      "SEO Technical Audit Checklist",
+      "How to Detect and Fix Crawl Errors",
+      "Technical SEO Audit Checklist 2026",
+      "Google Search Console Crawl Budget",
+      "Website Indexing Audit Guide",
+    ],
     featured: true,
     author: {
       name: "Md. Harun or Roshid",
@@ -145,7 +151,13 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "February 28, 2026",
     readTime: "6 min read",
     category: "Link Building",
-    tags: ["Link Building", "Off-Page SEO", "Authority Backlinks", "Digital PR", "White Hat"],
+    tags: [
+      "White-Hat Link Building Strategies",
+      "How to Build High DA Backlinks Safely",
+      "Manual Niche Outreach SEO",
+      "Penalty-Safe Backlink Building",
+      "High Authority Link Building Guide",
+    ],
     featured: false,
     author: {
       name: "Md. Harun or Roshid",
@@ -238,7 +250,13 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "February 12, 2026",
     readTime: "5 min read",
     category: "Keyword Strategy",
-    tags: ["Keyword Research", "Search Intent", "Conversion Rate", "SERP Analysis", "Content Strategy"],
+    tags: [
+      "Keyword Search Intent Optimization",
+      "Transactional vs Informational Keywords",
+      "How to Map Keywords to Search Intent",
+      "Low Competition Commercial Keywords",
+      "B2B SEO Lead Generation",
+    ],
     featured: false,
     author: {
       name: "Md. Harun or Roshid",
@@ -321,7 +339,13 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "January 20, 2026",
     readTime: "6 min read",
     category: "Local SEO",
-    tags: ["Local SEO", "Google Business Profile", "NAP Consistency", "Local Citations", "Google Maps"],
+    tags: [
+      "How to Rank in Google Maps 3-Pack",
+      "Google Business Profile Optimization Checklist",
+      "Local SEO Citation Building Guide",
+      "NAP Consistency for Local SEO",
+      "Local SEO Expert Bangladesh",
+    ],
     featured: false,
     author: {
       name: "Md. Harun or Roshid",
@@ -400,7 +424,13 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "March 20, 2026",
     readTime: "8 min read",
     category: "On-Page SEO",
-    tags: ["On-Page SEO", "Meta Tags", "Header Hierarchy", "Semantic SEO", "Keyword Optimization", "CTR"],
+    tags: [
+      "Complete On-Page SEO Checklist 2026",
+      "How to Optimize Title Tags and Meta Descriptions",
+      "H1 H2 H3 Heading Hierarchy SEO",
+      "On-Page SEO Optimization Guide",
+      "Improve Organic CTR Google",
+    ],
     featured: false,
     author: {
       name: "Md. Harun or Roshid",

@@ -13,13 +13,14 @@ export const metadata: Metadata = {
   description:
     "Actionable guides on Technical SEO, White-Hat Link Building, Search Intent, and Local Citations by Md. Harun or Roshid (Harun SEO).",
   keywords: [
-    "SEO Blog",
-    "Technical SEO Guides",
-    "Link Building Strategy",
-    "Search Intent Optimization",
-    "Local SEO Tips",
+    "SEO Technical Audit Checklist",
+    "On-Page SEO Checklist 2026",
+    "How to Fix Crawl Errors in Google Search Console",
+    "White-Hat Link Building Strategies",
+    "Local SEO Google Business Profile Guide",
+    "Generative Engine Optimization GEO Guide",
+    "Shopify WordPress Technical SEO Audit",
     "Harun SEO Blog",
-    "ScaleUP Ads Agency SEO",
   ],
   alternates: {
     canonical: "https://www.harunseo.com/blog",

@@ -32,23 +32,16 @@ export const metadata: Metadata = {
   description:
     "Learn about Md. Harun or Roshid (Harun SEO), Senior SEO Specialist at ScaleUP Ads Agency with 5+ years of driving top rankings and organic growth.",
   keywords: [
-    "Harun Shah",
-    "Harun Shah SEO",
-    "Harun Shah SEO Specialist",
-    "Harun Sha",
-    "Harun Sha SEO",
-    "Harun SEO",
-    "Md Harun or Roshid SEO",
-    "Harun",
     "Md. Harun or Roshid",
-    "Md Harun or Roshid",
-    "SEO Executive",
-    "About Harun Shah",
+    "Harun SEO",
     "About Harun SEO",
-    "ScaleUP Ads Agency",
-    "SEO Specialist Biography",
-    "Technical SEO Expert",
-    "Backlink Specialist",
+    "Hire SEO Expert in Bangladesh",
+    "Senior SEO Specialist Bangladesh",
+    "Technical SEO Consultant Dhaka",
+    "On-Page SEO Specialist Bangladesh",
+    "White-Hat Link Building Expert",
+    "ScaleUP Ads Agency SEO",
+    "SEO Portfolio Bangladesh",
   ],
   alternates: {
     canonical: "https://www.harunseo.com/about",
@@ -61,16 +54,16 @@ export const metadata: Metadata = {
     type: "profile",
     images: [
       {
-        url: "/harun-shah.png",
-        width: 1200,
-        height: 1500,
-        alt: "Harun Shah - Senior SEO Specialist & Executive",
-      },
-      {
         url: "/harun-seo.png",
         width: 1200,
         height: 1500,
-        alt: "Harun SEO - Md Harun or Roshid SEO Specialist & Senior Executive",
+        alt: "Harun SEO - Md. Harun or Roshid SEO Specialist & Senior Executive in Bangladesh",
+      },
+      {
+        url: "/md-harun-or-roshid.png",
+        width: 1200,
+        height: 1500,
+        alt: "Md. Harun or Roshid - Senior Technical SEO Specialist",
       },
     ],
   },
@@ -220,8 +213,8 @@ export default function AboutPage() {
                 <div className="relative rounded-3xl overflow-hidden border-2 dark:border-[#8BBB92]/40 border-emerald-600/30 shadow-2xl dark:bg-[#092328] bg-white group">
                   <Image
                     src="/harun-seo.png"
-                    alt="Harun SEO - Md Harun or Roshid (Harun Sha) SEO Specialist & Executive"
-                    title="Harun SEO | Md Harun or Roshid (Harun Sha)"
+                    alt="Harun SEO — Md. Harun or Roshid, Senior SEO Specialist in Bangladesh"
+                    title="Harun SEO | Md. Harun or Roshid"
                     width={600}
                     height={750}
                     priority
