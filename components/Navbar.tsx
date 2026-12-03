@@ -137,6 +137,13 @@ export default function Navbar() {
       badge: "Tech",
     },
     {
+      name: "On-Page SEO Optimization",
+      desc: "Meta tags, H1-H3 structure, alt text & CTR",
+      href: "/#services",
+      icon: Search,
+      badge: "On-Page",
+    },
+    {
       name: "Semantic & Holistic On-Page",
       desc: "Topical clusters, entity mapping & schema",
       href: "/#services",
@@ -278,7 +285,7 @@ export default function Navbar() {
                           <div className="flex items-center gap-2">
                             <Sparkles className="w-4 h-4 text-[#2A835F]" />
                             <span className="text-xs font-bold uppercase tracking-wider dark:text-[#8BBB92] text-[#12544F]">
-                              Core SEO Services (8 Capabilities)
+                              Core SEO Services (9 Capabilities)
                             </span>
                           </div>
                           <Link

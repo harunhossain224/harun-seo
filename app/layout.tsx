@@ -324,6 +324,14 @@ const jsonLd = {
             "@type": "Offer",
             itemOffered: {
               "@type": "Service",
+              name: "On-Page SEO & Semantic Optimization",
+              description: "Title tags, meta descriptions, heading hierarchy (H1-H3), search-intent content tuning, image alt optimization, and semantic internal linking.",
+            },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
               name: "AI-First SEO & Generative Engine Optimization (GEO)",
               description: "Optimizing website entities for ChatGPT Search, Google Gemini AI Overviews (AIO), and Perplexity citations.",
             },

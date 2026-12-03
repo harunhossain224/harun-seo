@@ -23,7 +23,7 @@ import {
 interface ServiceItem {
   id: string;
   title: string;
-  category: "ai" | "cms" | "technical" | "local";
+  category: "ai" | "cms" | "technical" | "onpage" | "local";
   badge: string;
   icon: any;
   shortDesc: string;
@@ -120,9 +120,26 @@ export default function ServicesSection() {
       ],
     },
     {
+      id: "on-page-seo",
+      title: "On-Page SEO & Metadata Optimization",
+      category: "onpage",
+      badge: "Core On-Page",
+      icon: Search,
+      shortDesc: "Precision title tags, meta descriptions, H1-H3 hierarchy, internal linking, and intent-aligned page optimization for higher CTR & rankings.",
+      fullDesc: "Every ranking starts with a well-structured page. I audit and optimize every individual URL—from search-intent mapping and CTR-focused titles to semantic headings, keyword placement, image alt attributes, and contextual internal links.",
+      deliverables: [
+        "Title tag & Meta description optimization for maximum SERP CTR",
+        "Clean H1, H2, H3 heading structure & keyword hierarchy",
+        "Search intent alignment & NLP content optimization",
+        "SEO-friendly URL slugs & canonical tag hygiene",
+        "Image compression, descriptive filenames & Alt text optimization",
+        "Strategic internal linking & anchor text distribution",
+      ],
+    },
+    {
       id: "semantic-seo",
       title: "Semantic & Holistic On-Page SEO",
-      category: "technical",
+      category: "onpage",
       badge: "Topical Authority",
       icon: FileCode,
       shortDesc: "Topical authority clusters, entity relationships, CTR-driven metadata, and comprehensive semantic content.",
@@ -187,16 +204,17 @@ export default function ServicesSection() {
             Comprehensive <span className="dark:text-[#8BBB92] text-[#2A835F]">SEO Services</span> for Sustainable Ranking
           </h2>
           <p className="mt-4 dark:text-gray-300 text-gray-700 text-base sm:text-lg">
-            From in-depth Technical SEO Audits to White-Hat Link Building and AI-First GEO optimization, Harun SEO delivers measurable organic search growth across Bangladesh and global markets.
+            From On-Page SEO Optimization and Technical SEO Audits to White-Hat Link Building and AI-First GEO, Harun SEO delivers measurable organic search growth across Bangladesh and global markets.
           </p>
 
-          {/* Filter Tabs matching Sourov's categories */}
+          {/* Filter Tabs */}
           <div className="mt-8 flex flex-wrap items-center justify-center gap-2">
             {[
               { id: "all", label: "All Services" },
+              { id: "onpage", label: "On-Page SEO" },
+              { id: "technical", label: "Technical SEO" },
               { id: "ai", label: "AI & GEO SEO" },
               { id: "cms", label: "CMS & E-Commerce" },
-              { id: "technical", label: "Technical & Semantic" },
               { id: "local", label: "Local & Link Building" },
             ].map((tab) => (
               <button
@@ -215,7 +233,7 @@ export default function ServicesSection() {
         </div>
 
         {/* Services Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {filteredServices.map((service) => {
             const Icon = service.icon;
             return (
