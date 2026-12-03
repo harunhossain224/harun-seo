@@ -106,9 +106,9 @@ export function detectLanguage(text: string, currentSessionLang?: string): Suppo
     return "es";
   }
 
-  // 7. French Keywords
+  // 7. French Keywords (use French-specific words only so English "services"/"comment" don't misclassify)
   if (
-    /\b(bonjour|salut|comment|combien|services|service|gratuit|prix|référencement|referencement|pouvez|aide|aidez)\b/i.test(
+    /\b(bonjour|salut|combien|gratuit|prix|référencement|referencement|pouvez|aidez|merci)\b/i.test(
       lower
     )
   ) {
