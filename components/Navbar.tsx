@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import {
   Search,
@@ -217,8 +218,8 @@ export default function Navbar() {
       <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
         {/* Brand Logo */}
         <Link href="/" className="flex items-center gap-3 group">
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#2A835F] to-[#12544F] flex items-center justify-center border border-[#8BBB92]/40 shadow-md shadow-[#2A835F]/20 group-hover:scale-105 transition-transform">
-            <Search className="w-5 h-5 text-white" />
+          <div className="w-10 h-10 rounded-xl overflow-hidden border border-[#8BBB92]/40 shadow-md shadow-[#2A835F]/20 group-hover:scale-105 transition-transform">
+            <Image src="/harun-seo.png" alt="Md. Harun or Roshid - Harun SEO" width={40} height={40} className="w-full h-full object-cover" />
           </div>
           <div className="flex flex-col">
             <span className="font-bold text-lg dark:text-white text-[#092328] tracking-wide flex items-center gap-1.5">
