@@ -21,6 +21,10 @@ export const metadata: Metadata = {
     "Generative Engine Optimization GEO Guide",
     "Shopify WordPress Technical SEO Audit",
     "Harun SEO Blog",
+    "How Much Does SEO Cost in Bangladesh",
+    "How to Rank in Google Maps 3-Pack",
+    "How Long Does SEO Take",
+    "SEO Services Price in Bangladesh",
   ],
   alternates: {
     canonical: "https://www.harunseo.com/blog",
