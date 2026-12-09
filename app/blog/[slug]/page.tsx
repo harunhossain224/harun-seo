@@ -294,7 +294,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                           {block.items.map((item, i) => (
                             <li key={i} className="flex items-start gap-3 text-sm sm:text-base dark:text-gray-300 text-gray-700">
                               <CheckCircle2 className="w-5 h-5 text-[#2A835F] shrink-0 mt-0.5" />
-                              <span>{item}</span>
+                              <span>{renderRichText(item)}</span>
                             </li>
                           ))}
                         </ul>
@@ -308,7 +308,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                         {block.items.map((item, i) => (
                           <li key={i} className="flex items-start gap-2.5 text-sm sm:text-base dark:text-gray-300 text-gray-700">
                             <span className="w-2 h-2 rounded-full bg-[#2A835F] mt-2 shrink-0" />
-                            <span>{item}</span>
+                            <span>{renderRichText(item)}</span>
                           </li>
                         ))}
                       </ul>
