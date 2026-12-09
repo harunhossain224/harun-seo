@@ -14,6 +14,9 @@ export default function BlogCard({ post, featured = false }: BlogCardProps) {
         featured ? "lg:col-span-2 border-emerald-500/40 dark:border-[#2A835F]/60" : ""
       }`}
     >
+      {post.image && (
+        <img src={post.image} alt={post.title} loading="lazy" className="w-full h-44 object-cover rounded-2xl mb-5" />
+      )}
       <div>
         {/* Top Badges */}
         <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
