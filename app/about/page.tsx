@@ -27,10 +27,10 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: "About Md. Harun or Roshid (Harun SEO) - Senior SEO Expert",
+    absolute: "About Md. Harun or Roshid (Harun SEO) - SEO Expert in Bangladesh",
   },
   description:
-    "Learn about Md. Harun or Roshid (Harun SEO), Senior SEO Specialist at ScaleUP Ads Agency with 5+ years of driving top rankings and organic growth.",
+    "Learn about Md. Harun or Roshid (Harun SEO), a freelance SEO consultant in Bangladesh and Senior SEO Specialist at ScaleUP Ads Agency with 5+ years of driving top rankings and organic growth. Hire an SEO expert in Bangladesh for Technical SEO, Local SEO & GEO.",
   keywords: [
     "Md. Harun or Roshid",
     "Harun SEO",
@@ -42,12 +42,16 @@ export const metadata: Metadata = {
     "White-Hat Link Building Expert",
     "ScaleUP Ads Agency SEO",
     "SEO Portfolio Bangladesh",
+    "SEO Consultant in Bangladesh",
+    "Freelance SEO Expert in Bangladesh",
+    "GEO Consultant",
+    "SEO Expert in Bangladesh",
   ],
   alternates: {
     canonical: "https://www.harunseo.com/about",
   },
   openGraph: {
-    title: "About Md. Harun or Roshid (Harun SEO) - Senior SEO Expert",
+    title: "About Md. Harun or Roshid (Harun SEO) - SEO Expert in Bangladesh",
     description:
       "Learn about Md. Harun or Roshid (Harun SEO), Senior SEO Specialist at ScaleUP Ads Agency with 5+ years of expertise in Technical SEO and link building.",
     url: "https://www.harunseo.com/about",
