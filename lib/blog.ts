@@ -106,6 +106,10 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
+        type: "paragraph",
+        content: "Not sure which package fits your business? Explore our [Local SEO services](/#services) and [E-commerce SEO services](/#services) in detail, or read our step-by-step [Google Maps 3-Pack ranking guide](/blog/local-seo-mastery-dominate-google-maps-local-pack) to see how local rankings are won.",
+      },
+      {
         type: "h2",
         id: "what-affects-seo-cost",
         content: "4. 6 Factors That Affect SEO Cost",
@@ -128,7 +132,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "paragraph",
-        content: "Packages promising page-one rankings for BDT 5,000 usually rely on automated link spam, Private Blog Networks (PBNs), and copied content. These tactics can trigger Google penalties that take months — and far more money — to recover from. Ethical white-hat SEO costs more upfront because every deliverable is manual, transparent, and built to survive algorithm updates.",
+        content: "Packages promising page-one rankings for BDT 5,000 usually rely on automated link spam, Private Blog Networks (PBNs), and copied content. These tactics can trigger Google penalties that take months — and far more money — to recover from. [Ethical white-hat SEO](/#services) costs more upfront because every deliverable is manual, transparent, and built to survive algorithm updates.",
       },
       {
         type: "quote",
@@ -141,7 +145,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "paragraph",
-        content: "Because every website starts from a different baseline, any honest SEO expert will audit your site before quoting. At Harun SEO, every engagement starts with a free manual SEO audit covering technical health, indexing errors, competitor gaps, and ranking bottlenecks — so your quote reflects your actual needs, not a generic price list. Request your free SEO audit today and get a transparent, itemised proposal before spending a single taka.",
+        content: "Because every website starts from a different baseline, any honest SEO expert will audit your site before quoting. At Harun SEO, every engagement starts with [a free manual SEO audit](/#audit-form) covering technical health, indexing errors, competitor gaps, and ranking bottlenecks — so your quote reflects your actual needs, not a generic price list. Request your free SEO audit today and get a transparent, itemised proposal before spending a single taka.",
       },
     ],
   },
