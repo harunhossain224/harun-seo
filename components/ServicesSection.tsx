@@ -38,7 +38,7 @@ export default function ServicesSection() {
   const services: ServiceItem[] = [
     {
       id: "ai-first-seo",
-      title: "AI-First SEO Strategy & GEO",
+      title: "Generative Engine Optimization (GEO) & AI SEO Services",
       category: "ai",
       badge: "Modern AI Era",
       icon: Bot,
@@ -55,7 +55,7 @@ export default function ServicesSection() {
     },
     {
       id: "local-seo-booster",
-      title: "Local SEO Booster & Google Maps",
+      title: "Local SEO Services in Bangladesh & Google Maps 3-Pack",
       category: "local",
       badge: "High Conversion",
       icon: MapPin,
@@ -72,7 +72,7 @@ export default function ServicesSection() {
     },
     {
       id: "cms-seo",
-      title: "CMS SEO (WordPress, Shopify, Webflow)",
+      title: "WordPress & Shopify SEO Services",
       category: "cms",
       badge: "Platform Specialists",
       icon: Layers,
@@ -88,7 +88,7 @@ export default function ServicesSection() {
     },
     {
       id: "ecommerce-seo",
-      title: "E-Commerce SEO Dominance",
+      title: "E-commerce SEO Services in Bangladesh",
       category: "cms",
       badge: "Revenue Focused",
       icon: ShoppingBag,
@@ -104,7 +104,7 @@ export default function ServicesSection() {
     },
     {
       id: "technical-seo",
-      title: "Technical SEO & Crawl Budget",
+      title: "Technical SEO Services in Bangladesh",
       category: "technical",
       badge: "Core Foundation",
       icon: Wrench,
@@ -121,7 +121,7 @@ export default function ServicesSection() {
     },
     {
       id: "on-page-seo",
-      title: "On-Page SEO & Metadata Optimization",
+      title: "On-Page SEO Services & Metadata Optimization",
       category: "onpage",
       badge: "Core On-Page",
       icon: Search,
@@ -138,7 +138,7 @@ export default function ServicesSection() {
     },
     {
       id: "semantic-seo",
-      title: "Semantic & Holistic On-Page SEO",
+      title: "Semantic SEO & Topical Authority",
       category: "onpage",
       badge: "Topical Authority",
       icon: FileCode,
@@ -155,7 +155,7 @@ export default function ServicesSection() {
     },
     {
       id: "offpage-links",
-      title: "White-Hat Link Building & PR",
+      title: "White Hat Link Building Services",
       category: "local",
       badge: "Authority & Trust",
       icon: LinkIcon,
@@ -171,7 +171,7 @@ export default function ServicesSection() {
     },
     {
       id: "youtube-seo",
-      title: "YouTube & Video SEO Growth",
+      title: "YouTube SEO Services",
       category: "ai",
       badge: "Video Discovery",
       icon: Video,
@@ -201,7 +201,7 @@ export default function ServicesSection() {
             </span>
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold dark:text-white text-[#092328] tracking-tight">
-            Comprehensive <span className="dark:text-[#8BBB92] text-[#2A835F]">SEO Services</span> for Sustainable Ranking
+            SEO Services in <span className="dark:text-[#8BBB92] text-[#2A835F]">Bangladesh</span> for Sustainable Ranking
           </h2>
           <p className="mt-4 dark:text-gray-300 text-gray-700 text-base sm:text-lg">
             From On-Page SEO Optimization and Technical SEO Audits to White-Hat Link Building and AI-First GEO, Harun SEO delivers measurable organic search growth across Bangladesh and global markets.
