@@ -72,6 +72,20 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   };
 }
 
+function renderRichText(text: string) {
+  const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
+  return parts.map((part, i) => {
+    const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (match) {
+      return (
+        <Link key={i} href={match[2]} className="font-semibold text-[#2A835F] dark:text-[#8BBB92] underline underline-offset-2">
+          {match[1]}
+        </Link>
+      );
+    }
+    return <span key={i}>{part}</span>;
+  });
+}
 export default async function BlogPostPage({ params }: PageProps) {
   const { slug } = await params;
   const post = getPostBySlug(slug);
@@ -227,8 +241,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                       <p
                         key={index}
                         className="text-base sm:text-lg dark:text-gray-300 text-gray-700 leading-relaxed mb-6"
-                      >
-                        {block.content}
+                        {block.content ? renderRichText(block.content) : null}
                       </p>
                     );
                   }
