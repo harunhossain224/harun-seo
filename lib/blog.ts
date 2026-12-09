@@ -15,6 +15,7 @@ export interface BlogPost {
   category: "Technical SEO" | "Link Building" | "Keyword Strategy" | "Local SEO" | "On-Page SEO" | "AI SEO & GEO" | "E-Commerce SEO";
   tags: string[];
   featured?: boolean;
+  image?: string;
   author: {
     name: string;
     role: string;
@@ -30,6 +31,7 @@ export interface BlogPost {
 export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "how-long-does-seo-take-to-show-results",
+    image: "/blog/seo-timeline.jpg",
     title: "How Long Does SEO Take to Show Results? A Realistic Timeline Guide",
     excerpt: "Most websites start seeing meaningful SEO results in 3 to 6 months, but the real timeline depends on competition, site history, and budget. Here is the honest month-by-month breakdown.",
     date: "December 9, 2026",
@@ -144,6 +146,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "how-much-does-seo-cost-in-bangladesh",
+    image: "/blog/seo-cost.jpg",
     title: "How Much Does SEO Cost in Bangladesh? Complete Pricing Guide 2026",
     excerpt: "SEO services in Bangladesh typically cost between BDT 15,000 and BDT 150,000+ per month. This guide breaks down freelancer vs agency pricing, what affects the cost, and how to avoid cheap SEO traps.",
     date: "December 9, 2026",
@@ -265,6 +268,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "technical-seo-audit-checklist-fix-crawl-errors",
+    image: "/blog/technical-seo-audit.jpg",
     title: "Complete Technical SEO Audit Checklist: Fix Crawl Errors & Indexing Issues in 2026",
     excerpt: "Learn how to uncover hidden technical roadblocks that prevent search bots from discovering, crawling, and indexing your high-converting landing pages.",
     date: "March 15, 2026",
@@ -381,6 +385,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "white-hat-link-building-strategies-high-da-backlinks",
+    image: "/blog/link-building.jpg",
     title: "Ethical White-Hat Link Building: How to Acquire High-DA Authority Backlinks",
     excerpt: "Discover proven, penalty-safe off-page SEO methodologies to acquire authoritative, contextual backlinks without relying on dangerous PBNs or link farms.",
     date: "February 28, 2026",
@@ -480,6 +485,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "keyword-intent-optimization-organic-leads",
+    image: "/blog/keyword-intent.jpg",
     title: "Keyword Search Intent Mastery: Converting Traffic into High-Paying Leads",
     excerpt: "Learn how to categorize and target commercial and transactional search queries that attract qualified prospects ready to convert, rather than vanity pageviews.",
     date: "February 12, 2026",
@@ -569,6 +575,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "local-seo-mastery-dominate-google-maps-local-pack",
+    image: "/blog/local-seo.jpg",
     title: "Local SEO Mastery: How to Dominate Google 3-Pack & Local Maps in 2026",
     excerpt: "A tactical roadmap to optimizing Google Business Profile, securing hyper-local NAP citations, and generating high-converting local inbound calls.",
     date: "January 20, 2026",
@@ -654,6 +661,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "mastering-on-page-seo-checklist-google-rankings",
+    image: "/blog/on-page-seo.jpg",
     title: "Mastering On-Page SEO in 2026: Complete Checklist for Google #1 Rankings",
     excerpt: "Step-by-step masterclass on optimizing title tags, header hierarchy, semantic entity keywords, and search intent to maximize organic CTR and rankings.",
     date: "March 20, 2026",
@@ -771,6 +779,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "best-seo-expert-in-bangladesh-services-pricing",
+    image: "/blog/seo-expert-bangladesh.jpg",
     title: "Best SEO Expert in Bangladesh: Services & Growth",
     excerpt: "Hire Md. Harun or Roshid (Harun SEO), a top SEO expert in Bangladesh offering Technical SEO, Dhaka local ranking, and affordable growth.",
     date: "April 2, 2026",
@@ -845,6 +854,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "generative-engine-optimization-geo-chatgpt-ai-overviews",
+    image: "/blog/geo-ai-seo.jpg",
     title: "GEO Guide: Rank on ChatGPT & Google AI Overviews",
     excerpt: "Master Generative Engine Optimization (GEO) in 2026 to get your brand cited in ChatGPT Search, Google Gemini AI Overviews, and Perplexity.",
     date: "April 5, 2026",
@@ -919,6 +929,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "fix-discovered-currently-not-indexed-gsc-errors",
+    image: "/blog/gsc-indexing-fix.jpg",
     title: "Fix Discovered Currently Not Indexed in GSC Fast",
     excerpt: "Step-by-step fix for Discovered and Crawled - currently not indexed errors in Google Search Console to get your pages ranked quickly.",
     date: "April 8, 2026",
@@ -988,6 +999,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "shopify-wordpress-ecommerce-technical-seo-guide",
+    image: "/blog/ecommerce-seo.jpg",
     title: "Shopify & WordPress E-Commerce SEO Audit Guide",
     excerpt: "Complete Shopify, WordPress, and e-commerce technical SEO audit checklist to fix duplicate URLs, add Product schema, and boost sales.",
     date: "April 12, 2026",
