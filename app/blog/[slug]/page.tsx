@@ -241,6 +241,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                       <p
                         key={index}
                         className="text-base sm:text-lg dark:text-gray-300 text-gray-700 leading-relaxed mb-6"
+                        >
                         {block.content ? renderRichText(block.content) : null}
                       </p>
                     );
