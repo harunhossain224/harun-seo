@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     absolute: "About Md. Harun or Roshid (Harun SEO) - SEO Expert in Bangladesh",
   },
   description:
-    "Learn about Md. Harun or Roshid (Harun SEO), a freelance SEO consultant in Bangladesh and Senior SEO Specialist at ScaleUP Ads Agency with 5+ years of driving top rankings and organic growth. Hire an SEO expert in Bangladesh for Technical SEO, Local SEO & GEO.",
+    "Learn about Md. Harun or Roshid (Harun SEO), an SEO consultant in Dhaka, Bangladesh, AI SEO expert and Senior SEO Specialist at ScaleUP Ads Agency with 5+ years of driving top rankings and organic growth. SEO freelancer in Dhaka and digital marketing consultant in Bangladesh for Technical SEO, Local SEO & GEO.",
   keywords: [
     "Md. Harun or Roshid",
     "Harun SEO",
@@ -44,13 +44,13 @@ export const metadata: Metadata = {
     "SEO Portfolio Bangladesh",
     "SEO Consultant in Bangladesh",
     "Freelance SEO Expert in Bangladesh",
-    "GEO Consultant",
+    "GEO Consultant", "SEO Consultant in Dhaka", "SEO Freelancer in Dhaka", "AI SEO Expert in Bangladesh", "Digital Marketing Consultant in Bangladesh",
     "SEO Expert in Bangladesh",
   ],
   alternates: {
     canonical: "https://www.harunseo.com/about",
   },
-  openGraph: {
+  twitter: { card: "summary_large_image", title: "About Md. Harun or Roshid (Harun SEO) - SEO Expert in Bangladesh", description: "SEO consultant in Dhaka and AI SEO expert in Bangladesh - learn about Md. Harun or Roshid (Harun SEO), Senior SEO Specialist at ScaleUP Ads Agency.", images: ["/harun-seo.png"] }, openGraph: {
     title: "About Md. Harun or Roshid (Harun SEO) - SEO Expert in Bangladesh",
     description:
       "Learn about Md. Harun or Roshid (Harun SEO), Senior SEO Specialist at ScaleUP Ads Agency with 5+ years of expertise in Technical SEO and link building.",
@@ -217,7 +217,7 @@ export default function AboutPage() {
                 <div className="relative rounded-3xl overflow-hidden border-2 dark:border-[#8BBB92]/40 border-emerald-600/30 shadow-2xl dark:bg-[#092328] bg-white group">
                   <Image
                     src="/harun-seo.png"
-                    alt="Harun SEO — Md. Harun or Roshid, Senior SEO Specialist in Bangladesh"
+                    alt="Harun SEO — Md. Harun or Roshid, SEO consultant in Dhaka, Bangladesh and AI SEO expert"
                     title="Harun SEO | Md. Harun or Roshid"
                     width={600}
                     height={750}
@@ -243,7 +243,7 @@ export default function AboutPage() {
                   <div className="absolute bottom-4 left-4 right-4 dark:bg-[#12544F]/95 bg-white/95 backdrop-blur-md p-4 rounded-2xl border dark:border-[#8BBB92]/40 border-emerald-600/30 shadow-2xl">
                     <div className="flex items-center justify-between">
                       <div>
-                        <h3 className="text-base font-extrabold dark:text-white text-[#092328]">Md. Harun or Roshid</h3>
+                        <p className="text-base font-extrabold dark:text-white text-[#092328]">Md. Harun or Roshid</p>
                         <p className="text-xs dark:text-[#8BBB92] text-[#12544F] font-semibold mt-0.5">
                           SEO Executive @ ScaleUP Ads Agency
                         </p>
@@ -301,7 +301,7 @@ export default function AboutPage() {
                     On <strong className="dark:text-white text-[#092328] font-semibold">01 July 2025</strong>, I officially joined <span className="dark:text-[#8BBB92] text-[#2A835F] font-bold">ScaleUP Ads Agency</span> as an SEO Executive. In this capacity, I oversee client campaigns, solve complex crawling and indexing bottlenecks, conduct deep competitor keyword research, and execute white-hat link building strategies that yield sustainable search growth.
                   </p>
                   <p>
-                    My core methodology centers around **Ethical White-Hat SEO**. I do not use risky PBNs or automated spam tools. Instead, every strategy is tailored around search engine guidelines, high-intent keyword targeting, site speed and technical health, and authentic outreach to secure genuine domain authority.
+                    My core methodology centers around <strong>Ethical White-Hat SEO</strong>. I do not use risky PBNs or automated spam tools. Instead, every strategy is tailored around search engine guidelines, high-intent keyword targeting, site speed and technical health, and authentic outreach to secure genuine domain authority. Explore my <Link href="/#services" className="font-semibold dark:text-[#8BBB92] text-[#12544F] hover:underline">SEO services in Bangladesh</Link> or read practical guides on the <Link href="/blog" className="font-semibold dark:text-[#8BBB92] text-[#12544F] hover:underline">SEO blog</Link>. Explore my <Link href="/#services" className="font-semibold dark:text-[#8BBB92] text-[#12544F] hover:underline">SEO services in Bangladesh</Link> or read practical guides on the <Link href="/blog" className="font-semibold dark:text-[#8BBB92] text-[#12544F] hover:underline">SEO blog</Link>.
                   </p>
                 </div>
               </div>
