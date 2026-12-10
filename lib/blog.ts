@@ -462,7 +462,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "Validate robots.txt: Ensure critical CSS, JS, and high-priority directories are not blocked via Disallow rules.",
           "Check XML Sitemap health: Only clean 200 OK canonical URLs must be included in your sitemap.xml.",
           "Inspect meta robots tags: Verify that commercial pages do not accidentally have 'noindex, nofollow' tags.",
-          "Review Discovered vs. Crawled status in GSC to isolate content quality vs. crawl budget hurdles.",
+          "Review [Discovered vs. Crawled status](/blog/fix-discovered-currently-not-indexed-gsc-errors) in GSC to isolate content quality vs. crawl budget hurdles.",
         ],
       },
       {
@@ -502,7 +502,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "paragraph",
-        content: "Rich snippets significantly boost Organic Click-Through Rates (CTR). Implement structured data using JSON-LD format for Organization, LocalBusiness, FAQPage, Article, and Product entities. Test your implementations directly using the Google Rich Results Test tool.",
+        content: "Rich snippets significantly boost Organic Click-Through Rates (CTR). Implement [structured data using JSON-LD](/blog/mastering-on-page-seo-checklist-google-rankings) format for Organization, LocalBusiness, FAQPage, Article, and Product entities. Test your implementations directly using the Google Rich Results Test tool.",
       },
       {
         type: "h2",
@@ -512,6 +512,11 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "paragraph",
         content: "Categorize findings into Critical (instant indexing blockers), Moderate (internal links & broken redirects), and Low priority (minor image optimizations). By resolving critical technical hurdles first, you pave the way for sustainable organic traffic growth.",
+    },
+    {
+      type: "paragraph",
+      content:
+        "Found issues in your own audit? Request a [free SEO audit](/#audit-form) and get a prioritised fix list for your site.",
       },
     ],
   },
