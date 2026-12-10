@@ -19,14 +19,14 @@ export async function GET() {
     </image:image>
     <image:image>
       <image:loc>${baseUrl}/md-harun-or-roshid.png</image:loc>
-      <image:title>Md. Harun or Roshid - Technical & On-Page SEO Specialist</image:title>
+      <image:title>Md. Harun or Roshid - Technical &amp; On-Page SEO Specialist</image:title>
       <image:caption>Md. Harun or Roshid Official SEO Expert Profile in Dhaka, Bangladesh</image:caption>
       <image:geo_location>Dhaka, Bangladesh</image:geo_location>
     </image:image>
     <image:image>
       <image:loc>${baseUrl}/harun.png</image:loc>
       <image:title>Md. Harun or Roshid (Harun SEO) Portrait</image:title>
-      <image:caption>Md. Harun or Roshid — SEO & Generative Engine Optimization Specialist</image:caption>
+      <image:caption>Md. Harun or Roshid — SEO &amp; Generative Engine Optimization Specialist</image:caption>
       <image:geo_location>Dhaka, Bangladesh</image:geo_location>
     </image:image>
   </url>
