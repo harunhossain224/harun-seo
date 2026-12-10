@@ -1080,7 +1080,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "paragraph",
-        content: "Connect your Person, Organization, Service, and BlogPosting schemas cleanly using @id references and sameAs arrays. When every page reinforces the same verified entity identity, both Google and AI models promote your domain above competitors.",
+        content: "Connect your Person, Organization, Service, and BlogPosting schemas cleanly using @id references and sameAs arrays. When every page reinforces the same verified entity identity, both Google and AI models promote your domain above competitors.", }, { type: "paragraph", content: "GEO works best on a technically sound site. Check yours with the [best SEO tools for beginners](/blog/best-seo-tools-for-beginners), explore our [SEO services](/#services), or request a [free SEO audit](/#audit-form) to see where you stand.",
       },
     ],
   },
