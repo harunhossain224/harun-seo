@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { Search, Mail, Phone, MapPin, ShieldCheck } from "lucide-react";
+import Image from "next/image";
+import { Mail, Phone, MapPin, ShieldCheck } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -11,8 +12,8 @@ export default function Footer() {
           {/* Brand Col */}
           <div className="lg:col-span-5 space-y-4">
             <Link href="/" className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#2A835F] to-[#12544F] flex items-center justify-center border border-[#8BBB92]/40 shadow-md">
-                <Search className="w-5 h-5 text-white" />
+                            <div className="w-10 h-10 rounded-xl overflow-hidden border border-[#8BBB92]/40 shadow-md">
+                                <Image src="/harun-seo.png" alt="Md. Harun or Roshid - Harun SEO" width={40} height={40} className="w-full h-full object-cover" />
               </div>
               <span className="font-bold text-xl dark:text-white text-[#092328] tracking-wide">
                 HARUN <span className="text-[#2A835F] font-extrabold">SEO</span>
