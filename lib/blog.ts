@@ -1187,7 +1187,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "paragraph",
-        content: "Without disciplined technical architecture, faceted search filters (?sort_by=, ?color=, ?page=) consume your entire crawl budget while high-margin collection and product pages sit unindexed.",
+        content: "Without disciplined [technical architecture](/blog/technical-seo-audit-checklist-fix-crawl-errors), faceted search filters (?sort_by=, ?color=, ?page=) consume your entire crawl budget while high-margin collection and product pages sit unindexed.",
       },
       {
         type: "h2",
@@ -1219,7 +1219,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "paragraph",
-        content: "Implement valid Product, Offer, AggregateRating, and Review structured data so Google displays live prices, stock availability, and star ratings directly on the SERP—dramatically lifting organic Click-Through Rate (CTR) and revenue.",
+        content: "Implement valid Product, Offer, AggregateRating, and Review structured data so Google displays live prices, stock availability, and star ratings directly on the SERP—dramatically lifting organic Click-Through Rate (CTR) and revenue.", }, { type: "paragraph", content: "Planning the budget for an e-commerce SEO fix? See [how much SEO costs in Bangladesh](/blog/how-much-does-seo-cost-in-bangladesh) and explore our [SEO services](/#services) for Shopify and WordPress stores.",
       },
     ],
   },
