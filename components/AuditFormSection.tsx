@@ -238,7 +238,7 @@ export default function AuditFormSection() {
                 <form onSubmit={handleSubmit} className="space-y-4">
                   <h3 className="text-xl font-bold dark:text-white text-[#092328] mb-1">Submit Your Website Info</h3>
                   <p className="text-xs dark:text-gray-300 text-gray-600 mb-5">
-                    Fill out the quick form below. The audit details will be delivered directly to Harun&apos;s email.
+                    Fill out the quick form below to request a website SEO audit in Bangladesh through our SEO audit service in Bangladesh, and ask about monthly SEO packages in Bangladesh. The audit details will be delivered directly to Harun&apos;s email.
                   </p>
 
                   {errorMessage && (
