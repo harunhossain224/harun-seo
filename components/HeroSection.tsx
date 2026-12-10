@@ -154,7 +154,7 @@ export default function HeroSection() {
                   <div className="relative w-16 h-16 rounded-2xl overflow-hidden border-2 border-[#2A835F] shadow-md shrink-0 bg-gray-100 dark:bg-[#092328]">
                     <Image
                       src="/harun-seo.png"
-                      alt="Md. Harun or Roshid - Top-Ranked SEO Expert in Bangladesh"
+                      alt="Md. Harun or Roshid - SEO expert providing SEO services in Bangladesh, including SEO for small business in Bangladesh"
                       title="Md. Harun or Roshid - Top SEO Consultant"
                       width={140}
                       height={140}
