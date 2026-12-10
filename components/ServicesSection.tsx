@@ -72,7 +72,7 @@ export default function ServicesSection() {
     },
     {
       id: "cms-seo",
-      title: "WordPress & Shopify SEO Services",
+      title: "WordPress & Shopify SEO Services in Bangladesh",
       category: "cms",
       badge: "Platform Specialists",
       icon: Layers,
@@ -121,7 +121,7 @@ export default function ServicesSection() {
     },
     {
       id: "on-page-seo",
-      title: "On-Page SEO Services & Metadata Optimization",
+      title: "On-Page SEO Services in Bangladesh & Metadata Optimization",
       category: "onpage",
       badge: "Core On-Page",
       icon: Search,
@@ -155,7 +155,7 @@ export default function ServicesSection() {
     },
     {
       id: "offpage-links",
-      title: "White Hat Link Building Services",
+      title: "White Hat Link Building Services in Bangladesh",
       category: "local",
       badge: "Authority & Trust",
       icon: LinkIcon,
@@ -171,7 +171,7 @@ export default function ServicesSection() {
     },
     {
       id: "youtube-seo",
-      title: "YouTube SEO Services",
+      title: "YouTube SEO Services in Bangladesh",
       category: "ai",
       badge: "Video Discovery",
       icon: Video,
@@ -204,7 +204,7 @@ export default function ServicesSection() {
             SEO Services in <span className="dark:text-[#8BBB92] text-[#2A835F]">Bangladesh</span> for Sustainable Ranking
           </h2>
           <p className="mt-4 dark:text-gray-300 text-gray-700 text-base sm:text-lg">
-            From On-Page SEO Optimization and Technical SEO Audits to White-Hat Link Building and AI-First GEO, Harun SEO delivers measurable organic search growth across Bangladesh and global markets.
+            From On-Page SEO Optimization and Technical SEO Audits to White-Hat Link Building and AI-First GEO, Harun SEO delivers the best SEO services in Bangladesh for small businesses and global brands, with measurable organic search growth and flexible SEO packages in Bangladesh.
           </p>
 
           {/* Filter Tabs */}
