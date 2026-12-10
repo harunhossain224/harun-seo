@@ -44,14 +44,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
   }
 
-  const url = `https://www.harunseo.com/blog/${post.slug}`;
+  const url = `https://www.harunseo.com/blog/${post.slug}`; const coverImage = post.image ? `https://www.harunseo.com${post.image}` : "https://www.harunseo.com/og-image.jpg"; const secondaryKeywords: Record<string, string> = { "technical-seo-audit-checklist-2026": "Technical SEO expert in Bangladesh", "local-seo-guide-bangladesh-businesses": "Google Maps SEO service Bangladesh", "on-page-seo-checklist-2026": "On-page SEO services in Bangladesh", "ecommerce-seo-guide-bangladesh": "Shopify SEO services Bangladesh", "generative-engine-optimization-geo-guide": "ChatGPT SEO service", "white-hat-link-building-strategies-2026": "Guest posting service Bangladesh", "seo-cost-bangladesh-pricing-guide": "SEO packages in Bangladesh" }; const secondaryKeyword = secondaryKeywords[post.slug];
 
   return {
     title: {
       absolute: `${post.title} | Harun SEO`,
     },
     description: post.excerpt,
-    keywords: post.tags,
+    keywords: secondaryKeyword ? [...post.tags, secondaryKeyword] : post.tags,
     alternates: {
       canonical: url,
     },
@@ -62,10 +62,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       type: "article",
       publishedTime: post.date,
       authors: [post.author.name],
-      tags: post.tags,
+      tags: post.tags, images: [{ url: coverImage, width: 1200, height: 630, alt: post.title }],
     },
     twitter: {
-      card: "summary_large_image",
+      card: "summary_large_image", images: [coverImage],
       title: `${post.title} | Harun SEO`,
       description: post.excerpt,
     },
@@ -100,7 +100,7 @@ export default async function BlogPostPage({ params }: PageProps) {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    headline: post.title,
+    headline: post.title, image: post.image ? `https://www.harunseo.com${post.image}` : "https://www.harunseo.com/og-image.jpg",
     description: post.excerpt,
     datePublished: post.date,
     author: {
@@ -121,7 +121,7 @@ export default async function BlogPostPage({ params }: PageProps) {
       "@type": "WebPage",
       "@id": shareUrl,
     },
-    keywords: post.tags.join(", "),
+    keywords: post.tags.join(", "), }; const breadcrumbJsonLd = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [ { "@type": "ListItem", position: 1, name: "Home", item: "https://www.harunseo.com" }, { "@type": "ListItem", position: 2, name: "Blog", item: "https://www.harunseo.com/blog" }, { "@type": "ListItem", position: 3, name: post.title, item: shareUrl } ]
   };
 
   return (
@@ -130,7 +130,7 @@ export default async function BlogPostPage({ params }: PageProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <Navbar />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} /> <Navbar />
 
       <article className="pt-32 pb-20 md:pt-40 md:pb-28 relative">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
