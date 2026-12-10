@@ -217,7 +217,7 @@ export default function Navbar() {
     >
       <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
         {/* Brand Logo */}
-        <Link href="/" className="flex items-center gap-3 group" onClick={(e) => { if (pathname === "/") { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); window.history.pushState(null, "", "/"); setActiveSection(""); } }}">
+        <Link href="/" className="flex items-center gap-3 group" onClick={(e) => { if (pathname === "/") { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); window.history.pushState(null, "", "/"); setActiveSection(""); } }}>
           <div className="w-10 h-10 rounded-xl overflow-hidden border border-[#8BBB92]/40 shadow-md shadow-[#2A835F]/20 group-hover:scale-105 transition-transform">
             <Image src="/harun-seo.png" alt="Md. Harun or Roshid - Harun SEO" width={40} height={40} className="w-full h-full object-cover" />
           </div>
