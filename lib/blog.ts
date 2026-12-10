@@ -711,7 +711,12 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "paragraph",
-        content: "Ensure your primary H1, meta title, opening 100 words, and subheadings explicitly answer the searcher's core query without unnecessary fluff. Search engines detect fast dwell times and high engagement as proof of satisfying user intent.",
+        content: "Ensure your primary H1, meta title, [opening 100 words](/blog/mastering-on-page-seo-checklist-google-rankings), and subheadings explicitly answer the searcher's core query without unnecessary fluff. Search engines detect fast dwell times and high engagement as proof of satisfying user intent.",
+    },
+    {
+      type: "paragraph",
+      content:
+        "Once your intent map is ready, pick the [best SEO tools for beginners](/blog/best-seo-tools-for-beginners) to track it, or explore our [SEO services](/#services) and let us build the funnel for you.",
       },
     ],
   },
