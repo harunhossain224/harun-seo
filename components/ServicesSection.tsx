@@ -42,7 +42,7 @@ export default function ServicesSection() {
       category: "ai",
       badge: "Modern AI Era",
       icon: Bot,
-      shortDesc: "Generative Engine Optimization (GEO) & LLMO to secure top visibility on ChatGPT, Google Gemini, Perplexity, and Bing AI.",
+      shortDesc: "Generative Engine Optimization (GEO) & LLMO to secure top visibility on ChatGPT, Google Gemini, Perplexity, and Bing AI with a dedicated ChatGPT SEO service.",
       fullDesc: "Modern search extends beyond traditional ten blue links. My AI-First SEO strategy optimizes your website to be recommended, cited, and summarized by LLM engines like ChatGPT Search, Google Gemini AI Overviews (AIO), Perplexity, and Microsoft Copilot.",
       deliverables: [
         "AIO (AI Overviews) & LLMO entity optimization",
@@ -59,7 +59,7 @@ export default function ServicesSection() {
       category: "local",
       badge: "High Conversion",
       icon: MapPin,
-      shortDesc: "Dominate Google Maps 3-Pack, optimize Google Business Profile (GBP), and capture high-intent local customer calls.",
+      shortDesc: "Dominate Google Maps 3-Pack, optimize Google Business Profile (GBP), and capture high-intent local customer calls with a local SEO expert in Bangladesh and Google Maps SEO service.",
       fullDesc: "Capture customers searching in your immediate geographic area. I optimize your Google Business Profile (GBP), build consistent Name-Address-Phone (NAP) citations across tier-1 directories, and rank your local service pages in Google's coveted 3-Pack.",
       deliverables: [
         "Google Business Profile (GBP) audit & verification optimization",
@@ -76,7 +76,7 @@ export default function ServicesSection() {
       category: "cms",
       badge: "Platform Specialists",
       icon: Layers,
-      shortDesc: "Platform-specific SEO tuning for WordPress, Shopify, Webflow, and Wix to maximize indexing and render speed.",
+      shortDesc: "Platform-specific SEO tuning for WordPress, Shopify, Webflow, and Wix to maximize indexing and render speed, from a WordPress SEO expert in Bangladesh offering Shopify SEO services.",
       fullDesc: "Different CMS platforms have unique technical hurdles, from Shopify's URL structures and collection loops to WordPress plugin bloat and Webflow schema limits. I tailor SEO solutions specifically to your platform's architecture.",
       deliverables: [
         "WordPress SEO: Rank Math / Yoast tuning & asset cleanup",
@@ -92,7 +92,7 @@ export default function ServicesSection() {
       category: "cms",
       badge: "Revenue Focused",
       icon: ShoppingBag,
-      shortDesc: "Scale transactional traffic for products, collections, and buyer-intent category pages to boost sales.",
+      shortDesc: "Scale transactional traffic for products, collections, and buyer-intent category pages to boost sales with an ecommerce SEO expert in Bangladesh.",
       fullDesc: "E-commerce SEO targets high-converting commercial and transactional queries. I optimize product facet navigation, schema markup, product reviews, and category authority to transform organic visitors into paying customers.",
       deliverables: [
         "Product & Collection page on-page optimization",
@@ -108,7 +108,7 @@ export default function ServicesSection() {
       category: "technical",
       badge: "Core Foundation",
       icon: Wrench,
-      shortDesc: "Eliminate crawl traps, 404 chains, indexing friction, canonical errors, and Core Web Vitals speed bottlenecks.",
+      shortDesc: "Eliminate crawl traps, 404 chains, indexing friction, canonical errors, and Core Web Vitals speed bottlenecks, handled by a technical SEO expert in Bangladesh.",
       fullDesc: "Technical SEO ensures search engines can effortlessly crawl, understand, and index every critical page on your domain. I conduct in-depth log file and site audits to eradicate technical barriers preventing top rankings.",
       deliverables: [
         "XML Sitemap & Robots.txt architectural optimization",
@@ -159,7 +159,7 @@ export default function ServicesSection() {
       category: "local",
       badge: "Authority & Trust",
       icon: LinkIcon,
-      shortDesc: "100% manual high-DA backlinks, contextual tier-1 placements, profile authority, and zero spam PBNs.",
+      shortDesc: "100% manual high-DA backlinks, contextual tier-1 placements, profile authority, and zero spam PBNs through an SEO backlink service and guest posting service in Bangladesh.",
       fullDesc: "Backlinks are search engine votes of confidence. I strictly execute manual, ethical, white-hat link acquisition strategies to grow your domain rating (DR/DA) sustainably without penalty risks.",
       deliverables: [
         "High-DA contextual link outreach & placements",
@@ -175,7 +175,7 @@ export default function ServicesSection() {
       category: "ai",
       badge: "Video Discovery",
       icon: Video,
-      shortDesc: "Rank videos on both YouTube search and Google Video SERP carousels for explosive brand exposure.",
+      shortDesc: "Rank videos on both YouTube search and Google Video SERP carousels for explosive brand exposure, guided by a YouTube SEO expert in Bangladesh.",
       fullDesc: "YouTube is the second largest search engine in the world. I optimize video titles, tags, descriptions, chapter timestamps, and semantic transcripts to rank in YouTube suggested algorithms and Google Video search snippets.",
       deliverables: [
         "Keyword research for high-velocity video queries",
