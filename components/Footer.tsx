@@ -11,7 +11,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b dark:border-[#12544F] border-emerald-600/20">
           {/* Brand Col */}
           <div className="lg:col-span-5 space-y-4">
-            <Link href="/" className="flex items-center gap-3">
+            <Link href="/" className="flex items-center gap-3" onClick={(e) => { if (window.location.pathname === "/") { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); } }}">
                             <div className="w-10 h-10 rounded-xl overflow-hidden border border-[#8BBB92]/40 shadow-md">
                                 <Image src="/harun-seo.png" alt="Md. Harun or Roshid - Harun SEO" width={40} height={40} className="w-full h-full object-cover" />
               </div>
