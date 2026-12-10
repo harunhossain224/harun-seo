@@ -31,7 +31,7 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div className="lg:col-span-3 space-y-3">
-            <h4 className="text-sm font-bold dark:text-white text-[#092328] uppercase tracking-wider">Quick Navigation</h4>
+            <h3 className="text-sm font-bold dark:text-white text-[#092328] uppercase tracking-wider">Quick Navigation</h3>
             <ul className="space-y-2 text-xs sm:text-sm">
               <li><Link href="/" className="hover:text-[#2A835F] transition-colors">Home</Link></li>
               <li><Link href="/about" className="hover:text-[#2A835F] transition-colors">About Specialist</Link></li>
@@ -46,7 +46,7 @@ export default function Footer() {
 
           {/* Direct Contact Info */}
           <div className="lg:col-span-4 space-y-3">
-            <h4 className="text-sm font-bold dark:text-white text-[#092328] uppercase tracking-wider">Direct Contact</h4>
+            <h3 className="text-sm font-bold dark:text-white text-[#092328] uppercase tracking-wider">Direct Contact</h3>
             <div className="space-y-2.5 text-xs sm:text-sm">
               <a href="mailto:harunsha197@gmail.com" className="flex items-center gap-3 hover:text-[#2A835F] transition-colors">
                 <Mail className="w-4 h-4 text-[#2A835F]" /> harunsha197@gmail.com
