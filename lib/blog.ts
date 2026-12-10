@@ -751,7 +751,7 @@ export const BLOG_POSTS: BlogPost[] = [
     content: [
       {
         type: "paragraph",
-        content: "For service-based companies and physical storefronts, appearing in the coveted Google Local 3-Pack accounts for over 44% of total local clicks. Ranking locally requires an optimized Google Business Profile, consistent citations, and localized on-page signals.",
+        content: "For service-based companies and physical storefronts, appearing in the coveted Google Local 3-Pack accounts for over 44% of total local clicks. Ranking locally requires an optimized [Google Business Profile](/blog/best-seo-tools-for-beginners), consistent citations, and localized on-page signals.",
       },
       {
         type: "h2",
@@ -803,6 +803,11 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "paragraph",
         content: "Google uses review quantity, velocity, and keyword sentiment in reviews as ranking factors. Encourage satisfied customers to mention specific services in their reviews, and always reply promptly and professionally to every review received.",
+    },
+    {
+      type: "paragraph",
+      content:
+        "Want your business in the 3-Pack? Explore our [SEO services](/#services) or request a [free SEO audit](/#audit-form) to see exactly what's holding your local rankings back.",
       },
     ],
   },
