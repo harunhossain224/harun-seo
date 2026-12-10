@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     description:
       "Actionable, data-driven guides on Technical SEO, White-Hat Link Building, Search Intent Optimization, and Local Citations by Md. Harun or Roshid (Harun SEO).",
     url: "https://www.harunseo.com/blog",
-    type: "website",
+    type: "website", images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Harun SEO Blog - SEO guides by Md. Harun or Roshid" }], }, twitter: { card: "summary_large_image", title: "SEO Blog & Industry Insights | Md. Harun or Roshid", description: "Actionable, data-driven guides on Technical SEO, White-Hat Link Building, Search Intent Optimization, and Local Citations by Md. Harun or Roshid (Harun SEO).", images: ["/og-image.jpg"]
   },
 };
 
@@ -61,7 +61,7 @@ export default function BlogPage() {
     },
     blogPost: posts.map((post) => ({
       "@type": "BlogPosting",
-      headline: post.title,
+      headline: post.title, image: post.image ? `https://www.harunseo.com${post.image}` : "https://www.harunseo.com/og-image.jpg",
       description: post.excerpt,
       url: `https://www.harunseo.com/blog/${post.slug}`,
       datePublished: post.date,
