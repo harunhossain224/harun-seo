@@ -24,12 +24,12 @@ export const metadata: Metadata = {
     template: "%s | Harun SEO",
   },
   description:
-    "Md. Harun or Roshid (Harun SEO) — Best SEO Expert in Bangladesh & Senior SEO Specialist in Dhaka at ScaleUP Ads Agency. 5+ years of Technical SEO, Local SEO, E-commerce SEO & AI-first GEO driving top Google rankings. Get a free SEO audit.",
+    "Md. Harun or Roshid (Harun SEO) — Best SEO Expert in Bangladesh & Senior SEO Specialist in Dhaka at ScaleUP Ads Agency. 5+ years providing SEO services in Bangladesh - technical, local, e-commerce & AI-first GEO for small businesses. Get a free SEO audit.",
   keywords: [
     "SEO Expert in Bangladesh",
     "Best SEO Expert in Bangladesh",
     "SEO Expert in Dhaka",
-    "SEO Services in Bangladesh",
+    "SEO Services in Bangladesh", "Best SEO Services in Bangladesh", "SEO Packages in Bangladesh", "SEO for Small Business in Bangladesh", "Technical SEO Expert in Bangladesh", "Local SEO Expert in Bangladesh", "Google Maps SEO Service Bangladesh", "On-Page SEO Services in Bangladesh", "Ecommerce SEO Expert Bangladesh", "Shopify SEO Services Bangladesh", "WordPress SEO Expert in Bangladesh", "ChatGPT SEO Service", "SEO Backlink Service Bangladesh", "Guest Posting Service Bangladesh", "YouTube SEO Expert in Bangladesh", "SEO Audit Service in Bangladesh", "Website SEO Audit Bangladesh", "Monthly SEO Packages Bangladesh",
     "Local SEO Services in Bangladesh",
     "E-commerce SEO Services Bangladesh",
     "Harun SEO",
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Md. Harun or Roshid (Harun SEO) - SEO Expert in Bangladesh",
     description:
-      "Md. Harun or Roshid (Harun SEO) — Best SEO Expert in Bangladesh & Senior SEO Specialist in Dhaka at ScaleUP Ads Agency. 5+ years of Technical SEO, Local SEO, E-commerce SEO & AI-first GEO driving top Google rankings. Get a free SEO audit.",
+      "Md. Harun or Roshid (Harun SEO) — Best SEO Expert in Bangladesh & Senior SEO Specialist in Dhaka at ScaleUP Ads Agency. 5+ years providing SEO services in Bangladesh - technical, local, e-commerce & AI-first GEO for small businesses. Get a free SEO audit.",
     url: "https://www.harunseo.com",
     siteName: "Harun SEO — Md. Harun or Roshid | SEO Expert in Bangladesh",
     locale: "en_US",
@@ -89,7 +89,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Md. Harun or Roshid (Harun SEO) - SEO Expert in Bangladesh",
     description:
-      "Md. Harun or Roshid (Harun SEO) — Best SEO Expert in Bangladesh & Senior SEO Specialist in Dhaka at ScaleUP Ads Agency. 5+ years of Technical SEO, Local SEO, E-commerce SEO & AI-first GEO driving top Google rankings. Get a free SEO audit.",
+      "Md. Harun or Roshid (Harun SEO) — Best SEO Expert in Bangladesh & Senior SEO Specialist in Dhaka at ScaleUP Ads Agency. 5+ years providing SEO services in Bangladesh - technical, local, e-commerce & AI-first GEO for small businesses. Get a free SEO audit.",
     images: ["/harun-seo.png"],
     creator: "@harunseo",
   },
