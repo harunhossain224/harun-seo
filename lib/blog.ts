@@ -394,7 +394,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "paragraph",
-        content: "Because every website starts from a different baseline, any honest SEO expert will audit your site before quoting. At Harun SEO, every engagement starts with [a free manual SEO audit](/#audit-form) covering technical health, indexing errors, competitor gaps, and ranking bottlenecks — so your quote reflects your actual needs, not a generic price list. Request your free SEO audit today and get a transparent, itemised proposal before spending a single taka.",       },       {         type: "paragraph",         content: "Wondering how soon you'll see movement? Read [how long SEO takes to show results](/blog/how-long-does-seo-take-to-show-results) for a realistic month-by-month timeline.",
+        content: "Because every website starts from a different baseline, any honest SEO expert will audit your site before quoting. At Harun SEO, every engagement starts with [a free manual SEO audit](/#audit-form) covering technical health, indexing errors, competitor gaps, and ranking bottlenecks — so your quote reflects your actual needs, not a generic price list. Request your free SEO audit today and get a transparent, itemised proposal before spending a single taka.",
       },
     ],
   },
@@ -1005,7 +1005,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "paragraph",
-        content: "Always insist on Google Search Console transparency, clear monthly deliverables, zero automated link spam, and proven case studies. Request your [free manual SEO audit](/#audit-form) on Harun SEO today to uncover your highest-ROI ranking opportunities.",
+        content: "Always insist on Google Search Console transparency, clear monthly deliverables, zero automated link spam, and proven case studies. Request your [free manual SEO audit](/#audit-form) on Harun SEO today to uncover your highest-ROI ranking opportunities.", }, { type: "paragraph", content: "Wondering how soon you'll see movement? Read [how long SEO takes to show results](/blog/how-long-does-seo-take-to-show-results) for a realistic month-by-month timeline.",
       },
     ],
   },
