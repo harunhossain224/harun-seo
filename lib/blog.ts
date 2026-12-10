@@ -889,7 +889,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "paragraph",
-        content: "Natural Language Processing (NLP) models evaluate whether your content genuinely answers what searchers need. Identify whether the query is informational ('how to fix crawl errors'), commercial ('best technical SEO tools'), or transactional ('hire SEO specialist'). Tailor your depth, media, and call-to-actions to match that exact intent.",
+        content: "Natural Language Processing (NLP) models evaluate whether your content genuinely answers what searchers need. Identify whether the query is informational ('how to fix crawl errors'), commercial ('best technical SEO tools'), or transactional ('hire SEO specialist'). Tailor your depth, media, and call-to-actions to [match that exact intent](/blog/keyword-intent-optimization-organic-leads).",
       },
       {
         type: "h2",
@@ -898,7 +898,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "paragraph",
-        content: "Uncompressed images kill page speed and hurt Core Web Vitals. Always serve next-gen formats (WebP or AVIF), specify explicit width and height dimensions to prevent layout shifts (CLS), and write descriptive, keyword-rich alt text that accurately describes the visual context for search bots and screen readers.",
+        content: "Uncompressed images kill page speed and [hurt Core Web Vitals](/blog/technical-seo-audit-checklist-fix-crawl-errors). Always serve next-gen formats (WebP or AVIF), specify explicit width and height dimensions to prevent layout shifts (CLS), and write descriptive, keyword-rich alt text that accurately describes the visual context for search bots and screen readers.",
       },
       {
         type: "h2",
@@ -927,6 +927,11 @@ export const BLOG_POSTS: BlogPost[] = [
           "Target search intent fulfilled comprehensively without fluff or keyword stuffing",
         ],
       },
+    {
+      type: "paragraph",
+      content:
+        "Want the right stack to check all of this? Start with the [best SEO tools for beginners](/blog/best-seo-tools-for-beginners) and work through this checklist once a month.",
+    },
     ],
   },
   {
