@@ -30,6 +30,138 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "best-seo-tools-for-beginners",
+    image: "/blog/seo-tools.jpg",
+    title: "Best SEO Tools for Beginners: Free & Paid Tools That Actually Help You Rank in 2026",
+    excerpt: "The best SEO tools for beginners in 2026 — free tools from Google plus the paid tools worth paying for, what each one actually does, and which 3 to start with.",
+    date: "December 10, 2026",
+    readTime: "7 min read",
+    category: "Keyword Strategy",
+    tags: [
+      "Best SEO Tools for Beginners",
+      "SEO Tools",
+      "Beginner SEO",
+      "Google Search Console",
+      "Keyword Research",
+    ],
+    featured: false,
+    author: {
+      name: "Md. Harun or Roshid",
+      role: "Senior SEO Executive",
+      agency: "ScaleUP Ads Agency",
+    },
+    tableOfContents: [
+      { id: "seo-tools-quick-answer", text: "1. Quick Answer: Start With 3 Free Tools" },
+      { id: "free-seo-tools", text: "2. The Free Starter Stack" },
+      { id: "paid-seo-tools", text: "3. Paid Tools Worth Paying For — and When" },
+      { id: "tools-not-worth-paying", text: "4. What Beginners Should Not Pay For Yet" },
+      { id: "beginner-seo-workflow", text: "5. A Simple 30-Minute Weekly Workflow" },
+      { id: "seo-tools-faq", text: "6. SEO Tools FAQ" },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        content: "What are the best SEO tools for beginners? Not the longest list — the shortest one that actually gets work done. Most beginners waste money on paid subscriptions before they have set up the free tools Google itself provides. This guide gives you the exact starter stack, what each tool actually does, and the point at which a paid tool genuinely becomes worth it.",
+      },
+      {
+        type: "callout",
+        title: "Quick Answer",
+        content: "Start with 3 free Google tools: Google Search Console, Google Analytics 4, and PageSpeed Insights. Add Google Keyword Planner for keyword ideas and your Google Business Profile if you serve local customers. Buy a paid tool only when you need competitor or backlink data you cannot get for free.",
+      },
+      {
+        type: "h2",
+        id: "seo-tools-quick-answer",
+        content: "1. Quick Answer: Start With 3 Free Tools",
+      },
+      {
+        type: "paragraph",
+        content: "SEO tools do not rank your website — the fixes and content you produce with them do. A beginner with Search Console open and one fix shipped every week will outrank a beginner paying for five premium suites and changing nothing. Start free, learn what each report means, and upgrade only when a specific job demands it.",
+      },
+      {
+        type: "h2",
+        id: "free-seo-tools",
+        content: "2. The Free Starter Stack",
+      },
+      {
+        type: "list",
+        items: [
+          "Google Search Console (free): The single most important SEO tool. It shows which queries bring impressions, which pages are indexed, and which crawl errors block you. If pages show as not indexed, follow our guide to [fix Discovered — currently not indexed errors](/blog/fix-discovered-currently-not-indexed-gsc-errors).",
+          "Google Analytics 4 (free): Shows which pages actually bring organic traffic, enquiries, and sales — so you optimise for revenue, not just rankings.",
+          "PageSpeed Insights (free): Google's own Core Web Vitals check. It tells you exactly why a page is slow on mobile and what to fix first.",
+          "Google Keyword Planner (free): Built for advertisers, but perfect for beginners to find keyword ideas and monthly search-volume ranges before writing content.",
+          "Google Business Profile (free): The starting point of local SEO. A complete, verified profile is how you enter Google Maps results — our [Local SEO Mastery guide](/blog/local-seo-mastery-dominate-google-maps-local-pack) walks through the full setup.",
+          "Microsoft Clarity (free): Heatmaps and session recordings that show where visitors click, scroll, and give up — the UX check most beginners skip entirely.",
+        ],
+      },
+      {
+        type: "h2",
+        id: "paid-seo-tools",
+        content: "3. Paid Tools Worth Paying For — and When",
+      },
+      {
+        type: "list",
+        items: [
+          "Ahrefs: Best for backlink analysis and competitor content gaps. Worth it when you start link building or auditing client websites professionally.",
+          "Semrush: Best for keyword difficulty data and rank tracking across many client projects. Worth it when you report positions to clients every month.",
+          "Screaming Frog SEO Spider: A desktop crawler that finds 404 errors, redirect chains, duplicate titles, and canonical problems across a whole site in minutes. It is the crawler behind a proper [technical SEO audit checklist](/blog/technical-seo-audit-checklist-fix-crawl-errors), and its free version covers small sites.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: "Notice the pattern: each paid tool earns its subscription when a real job needs it — a link-building campaign, client reporting, or a full technical audit. If none of those jobs is on your desk yet, the free stack is not a limitation; it is the correct toolkit. Our [SEO services](/#services) page shows how these tools fit into a complete professional workflow.",
+      },
+      {
+        type: "h2",
+        id: "tools-not-worth-paying",
+        content: "4. What Beginners Should Not Pay For Yet",
+      },
+      {
+        type: "checklist",
+        title: "Skip These Until the Free Stack Is Running",
+        items: [
+          "Rank trackers when you have no ranked keywords to track yet",
+          "All-in-one premium suites bought before Search Console and GA4 are even set up",
+          "Any tool or service promising guaranteed #1 rankings — no tool can deliver that",
+          "Automated backlink software — the fastest route to a Google penalty, not a ranking",
+        ],
+      },
+      {
+        type: "h2",
+        id: "beginner-seo-workflow",
+        content: "5. A Simple 30-Minute Weekly Workflow",
+      },
+      {
+        type: "list",
+        items: [
+          "Minutes 1-10 — Search Console: check Coverage for new indexing errors and note any query climbing toward page one.",
+          "Minutes 10-20 — Ship one fix: repair the error, improve one title tag, or add internal links to one weak page.",
+          "Minutes 20-30 — Keyword Planner: research one new keyword, record it in a simple sheet, and plan one piece of content around it.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: "Repeat this every week and results compound. How long before that work shows? Our honest breakdown of [how long SEO takes to show results](/blog/how-long-does-seo-take-to-show-results) sets the timeline, and the [SEO cost in Bangladesh guide](/blog/how-much-does-seo-cost-in-bangladesh) shows what tools plus professional help cost together if you later decide to hire support.",
+      },
+      {
+        type: "h2",
+        id: "seo-tools-faq",
+        content: "6. SEO Tools FAQ",
+      },
+      {
+        type: "list",
+        items: [
+          "Do beginners need paid SEO tools? No. The free Google stack covers indexing, traffic, speed, and keyword research until competitor or backlink data becomes necessary.",
+          "Which tool finds indexing errors? Google Search Console — its Pages report lists every indexing problem with the affected URLs.",
+          "Ahrefs or Semrush for a beginner? Neither, until the free stack is in place. After that, choose Ahrefs for link building and audits, Semrush for keyword tracking and client reporting.",
+        ],
+      },
+      {
+        type: "paragraph",
+        content: "Want me to check your website with these exact tools and show you what to fix first? Request a [free SEO audit](/#audit-form) — I will personally analyse your indexing, speed, and keyword gaps and send you a clear action plan, with no obligation.",
+      },
+    ],
+  },
+  {
     slug: "how-long-does-seo-take-to-show-results",
     image: "/blog/seo-timeline.jpg",
     title: "How Long Does SEO Take to Show Results? A Realistic Timeline Guide",
