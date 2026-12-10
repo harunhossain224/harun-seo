@@ -1141,7 +1141,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "paragraph",
-        content: "First, verify the URL returns HTTP 200 OK with a clean self-referencing canonical tag and zero noindex directives. Next, strengthen internal linking from your homepage, navigation, and GitHub/social entity hubs. Finally, use Google Search Console URL Inspection and click Request Indexing to move the URL into Google's priority crawl queue.",
+        content: "First, verify the URL returns HTTP 200 OK with a clean [self-referencing canonical tag](/blog/technical-seo-audit-checklist-fix-crawl-errors) and zero noindex directives. Next, strengthen internal linking from your homepage, navigation, and GitHub/social entity hubs. Finally, use [Google Search Console URL Inspection](/blog/best-seo-tools-for-beginners) and click Request Indexing to move the URL into Google's priority crawl queue.",
       },
       {
         type: "h2",
@@ -1150,7 +1150,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "paragraph",
-        content: "Keep admin, API, and utility endpoints cleanly disallowed in robots.txt and marked noindex so Googlebot spends 100% of your domain's crawl budget on revenue-generating landing pages and SEO guides.",
+        content: "Keep admin, API, and utility endpoints cleanly disallowed in robots.txt and marked noindex so Googlebot spends 100% of your domain's crawl budget on revenue-generating landing pages and SEO guides.", }, { type: "paragraph", content: "Still seeing pages stuck as discovered but not indexed? Request a [free SEO audit](/#audit-form) and we'll pinpoint the exact blocker for you.",
       },
     ],
   },
