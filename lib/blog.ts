@@ -516,7 +516,7 @@ export const BLOG_POSTS: BlogPost[] = [
     {
       type: "paragraph",
       content:
-        "Found issues in your own audit? Request a [free SEO audit](/#audit-form) and get a prioritised fix list for your site.",
+        "Found issues in your own audit? Request a [free SEO audit](/#audit-form) and get a prioritised fix list for your site. If you would rather have the fixes done for you, see my [Technical SEO services in Bangladesh](/services/technical-seo).",
       },
     ],
   },
@@ -1150,7 +1150,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "paragraph",
-        content: "Keep admin, API, and utility endpoints cleanly disallowed in robots.txt and marked noindex so Googlebot spends 100% of your domain's crawl budget on revenue-generating landing pages and SEO guides.", }, { type: "paragraph", content: "Still seeing pages stuck as discovered but not indexed? Request a [free SEO audit](/#audit-form) and we'll pinpoint the exact blocker for you.",
+        content: "Keep admin, API, and utility endpoints cleanly disallowed in robots.txt and marked noindex so Googlebot spends 100% of your domain's crawl budget on revenue-generating landing pages and SEO guides.", }, { type: "paragraph", content: "Still seeing pages stuck as discovered but not indexed? Request a [free SEO audit](/#audit-form) and we'll pinpoint the exact blocker for you. You can also see how my [Technical SEO services in Bangladesh](/services/technical-seo) handle crawl and indexing fixes end to end.",
       },
     ],
   },
