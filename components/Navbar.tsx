@@ -133,7 +133,7 @@ export default function Navbar() {
     {
       name: "Technical SEO Services in Bangladesh",
       desc: "Speed, index traps, 404s & Core Web Vitals",
-      href: "/#services",
+      href: "/services/technical-seo",
       icon: Wrench,
       badge: "Tech",
     },
