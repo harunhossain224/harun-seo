@@ -130,7 +130,46 @@ export default async function BlogPostPage({ params }: PageProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} /> <Navbar />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
+      {/* FAQPage schema only where a visible FAQ exists: the Tools post (3 Q&As) */}
+      {post.slug === "best-seo-tools-for-beginners" && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              "@id": "https://www.harunseo.com/blog/best-seo-tools-for-beginners#faq",
+              mainEntity: [
+                {
+                  "@type": "Question",
+                  name: "Do beginners need paid SEO tools?",
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: "No. The free Google stack covers indexing, traffic, speed, and keyword research until competitor or backlink data becomes necessary.",
+                  },
+                },
+                {
+                  "@type": "Question",
+                  name: "Which tool finds indexing errors?",
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: "Google Search Console — its Pages report lists every indexing problem with the affected URLs.",
+                  },
+                },
+                {
+                  "@type": "Question",
+                  name: "Ahrefs or Semrush for a beginner?",
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: "Neither, until the free stack is in place. After that, choose Ahrefs for link building and audits, Semrush for keyword tracking and client reporting.",
+                  },
+                },
+              ],
+            }),
+          }}
+        />
+      )} <Navbar />
 
       <article className="pt-32 pb-20 md:pt-40 md:pb-28 relative">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
