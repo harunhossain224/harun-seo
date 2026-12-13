@@ -29,6 +29,7 @@ interface ServiceItem {
   shortDesc: string;
   fullDesc: string;
   deliverables: string[];
+  href?: string;
 }
 
 export default function ServicesSection() {
@@ -104,6 +105,7 @@ export default function ServicesSection() {
     },
     {
       id: "technical-seo",
+      href: "/services/technical-seo",
       title: "Technical SEO Services in Bangladesh",
       category: "technical",
       badge: "Core Foundation",
@@ -252,7 +254,7 @@ export default function ServicesSection() {
                   </div>
 
                   <h3 className="text-xl font-bold dark:text-white text-[#092328] mb-2 group-hover:text-[#2A835F] transition-colors leading-snug">
-                    {service.title}
+                    {service.href ? <a href={service.href}>{service.title}</a> : service.title}
                   </h3>
                   <p className="text-sm dark:text-gray-300 text-gray-600 leading-relaxed mb-6">
                     {service.shortDesc}
@@ -260,7 +262,7 @@ export default function ServicesSection() {
                 </div>
 
                 <button
-                  onClick={() => setSelectedService(service)}
+                  onClick={() => { if (service.href) { window.location.href = service.href; } else { setSelectedService(service); } }}
                   className="w-full py-2.5 px-4 rounded-xl dark:bg-[#092328]/80 bg-[#f0f7f5] border dark:border-[#2A835F]/30 border-emerald-600/20 text-xs font-semibold dark:text-[#8BBB92] text-[#2A835F] hover:bg-[#2A835F] hover:text-white flex items-center justify-center gap-2 transition-all shadow-sm"
                 >
                   <span>View Scope & Deliverables</span>
